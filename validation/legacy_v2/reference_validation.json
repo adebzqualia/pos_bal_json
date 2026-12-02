@@ -1,0 +1,3476 @@
+{
+  "reference_file": "BELGIUM_Q2.xlsx",
+  "reference_sha256": "257726ca8c088cc168d9552dee84f84b2a49a0da06580deae479fca4a1e30fc1",
+  "method": "Independent safe parser evaluates the actual reference formulas over retained Base values. No production calculation rules are imported.",
+  "scope": "Every formula cell in every KPI sheet and Date calculation; cached results are comparisons only, never formula inputs.",
+  "native_excel_recalculation": false,
+  "limitations": [
+    "This is a validated subset evaluator for this workbook, not a general Excel engine.",
+    "Cached equality on the retained rows cannot recover deleted records or prove completeness of the full original dataset.",
+    "Absent historical KPI_2 C20:E20 references evaluate as zero in Excel; the production program deliberately marks them unavailable unless supplied.",
+    "KPI_2 G34 is a manual zero. Its source value is used only by this reference oracle; the runtime requires an explicit manual input."
+  ],
+  "tolerance": {
+    "absolute": "0.0000001",
+    "relative": "0.000000000001"
+  },
+  "formula_cells": 229,
+  "summary": {
+    "match": 229,
+    "runtime_match": 190,
+    "runtime_expected_unavailable": 11
+  },
+  "per_sheet": {
+    "KPI_1": {
+      "match": 37
+    },
+    "KPI_2": {
+      "match": 127
+    },
+    "KPI_3": {
+      "match": 37
+    },
+    "Date calculation": {
+      "match": 28
+    }
+  },
+  "constant_cells": 114,
+  "runtime_constants_summary": {
+    "match": 99,
+    "expected_unavailable": 1
+  },
+  "manual_or_historical_inputs": [
+    {
+      "cell": "KPI_2!C20",
+      "reference_value": null
+    },
+    {
+      "cell": "KPI_2!D20",
+      "reference_value": null
+    },
+    {
+      "cell": "KPI_2!E20",
+      "reference_value": null
+    },
+    {
+      "cell": "KPI_2!G34",
+      "reference_value": 0
+    }
+  ],
+  "cells": [
+    {
+      "sheet": "KPI_1",
+      "cell": "A10",
+      "source_formula": "=\"<\"&A11",
+      "cached": "<2025",
+      "recomputed": "<2025",
+      "cached_comparison": "match",
+      "runtime_value": "<2025",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B10",
+      "source_formula": "=SUMIFS(Base!B:B,Base!C:C,\">=01/01/2000\",Base!C:C,\"<01/01/\"&A11)",
+      "cached": 2564338.380000002,
+      "recomputed": 2564338.38,
+      "recomputed_exact_decimal": "2564338.38",
+      "cached_comparison": "match",
+      "difference_from_cached": -2e-09,
+      "runtime_value": 2564338.38,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A11",
+      "source_formula": "=A12-1",
+      "cached": 2025,
+      "recomputed": 2025,
+      "recomputed_exact_decimal": "2025",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 2025,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B11",
+      "source_formula": "=SUMIFS(Base!B:B,Base!C:C,\">=01/01/\"&A11,Base!C:C,\"<=31/12/\"&A11)",
+      "cached": 5066205.76,
+      "recomputed": 5066205.76,
+      "recomputed_exact_decimal": "5066205.76",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 5066205.76,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B12",
+      "source_formula": "=SUM(C12:N12)",
+      "cached": 644861.17,
+      "recomputed": 644861.17,
+      "recomputed_exact_decimal": "644861.17",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 644861.17,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "C12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$A$12,Base!$C:$C,\"<=31/01/\"&$A$12)",
+      "cached": 114211.62000000001,
+      "recomputed": 114211.62,
+      "recomputed_exact_decimal": "114211.62",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-11,
+      "runtime_value": 114211.62,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "D12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/02/\"&$A$12,Base!$C:$C,\"<=28/02/\"&$A$12)",
+      "cached": 112468.17,
+      "recomputed": 112468.17,
+      "recomputed_exact_decimal": "112468.17",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 112468.17,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "E12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/03/\"&$A$12,Base!$C:$C,\"<=31/03/\"&$A$12)",
+      "cached": 142846.2599999999,
+      "recomputed": 142846.26,
+      "recomputed_exact_decimal": "142846.26",
+      "cached_comparison": "match",
+      "difference_from_cached": 1e-10,
+      "runtime_value": 142846.26,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "F12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/04/\"&$A$12,Base!$C:$C,\"<=30/04/\"&$A$12)",
+      "cached": 102830.34000000001,
+      "recomputed": 102830.34,
+      "recomputed_exact_decimal": "102830.34",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-11,
+      "runtime_value": 102830.34,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "G12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/05/\"&$A$12,Base!$C:$C,\"<=31/05/\"&$A$12)",
+      "cached": 68163.69,
+      "recomputed": 68163.69,
+      "recomputed_exact_decimal": "68163.69",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 68163.69,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "H12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/06/\"&$A$12,Base!$C:$C,\"<=30/06/\"&$A$12)",
+      "cached": 104341.09000000007,
+      "recomputed": 104341.09,
+      "recomputed_exact_decimal": "104341.09",
+      "cached_comparison": "match",
+      "difference_from_cached": -7e-11,
+      "runtime_value": 104341.09,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "I12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/07/\"&$A$12,Base!$C:$C,\"<=31/07/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "J12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/08/\"&$A$12,Base!$C:$C,\"<=31/08/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "K12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/09/\"&$A$12,Base!$C:$C,\"<=30/09/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "L12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/10/\"&$A$12,Base!$C:$C,\"<=31/10/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "M12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/11/\"&$A$12,Base!$C:$C,\"<=30/11/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "N12",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/12/\"&$A$12,Base!$C:$C,\"<=31/12/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B13",
+      "source_formula": "=SUM(B10:B12)",
+      "cached": 8275405.310000002,
+      "recomputed": 8275405.31,
+      "recomputed_exact_decimal": "8275405.31",
+      "cached_comparison": "match",
+      "difference_from_cached": -2e-09,
+      "runtime_value": 8275405.31,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A18",
+      "source_formula": "=A10",
+      "cached": "<2025",
+      "recomputed": "<2025",
+      "cached_comparison": "match",
+      "runtime_value": "<2025",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B18",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/01/2000\",Base!C:C,\"<01/01/\"&A19)",
+      "cached": 4737,
+      "recomputed": 4737,
+      "recomputed_exact_decimal": "4737",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 4737,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A19",
+      "source_formula": "=A11",
+      "cached": 2025,
+      "recomputed": 2025,
+      "recomputed_exact_decimal": "2025",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 2025,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B19",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/01/\"&A19,Base!C:C,\"<=31/12/\"&A19)",
+      "cached": 12368,
+      "recomputed": 12368,
+      "recomputed_exact_decimal": "12368",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 12368,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A20",
+      "source_formula": "=A12",
+      "cached": 2026,
+      "recomputed": 2026,
+      "recomputed_exact_decimal": "2026",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 2026,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B20",
+      "source_formula": "=SUM(C20:N20)",
+      "cached": 1378,
+      "recomputed": 1378,
+      "recomputed_exact_decimal": "1378",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 1378,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "C20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/01/\"&$A$12,Base!C:C,\"<=31/01/\"&$A$12)",
+      "cached": 181,
+      "recomputed": 181,
+      "recomputed_exact_decimal": "181",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 181,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "D20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/02/\"&$A$12,Base!C:C,\"<=28/02/\"&$A$12)",
+      "cached": 238,
+      "recomputed": 238,
+      "recomputed_exact_decimal": "238",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 238,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "E20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/03/\"&$A$12,Base!C:C,\"<=31/03/\"&$A$12)",
+      "cached": 290,
+      "recomputed": 290,
+      "recomputed_exact_decimal": "290",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 290,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "F20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/04/\"&$A$12,Base!C:C,\"<=30/04/\"&$A$12)",
+      "cached": 284,
+      "recomputed": 284,
+      "recomputed_exact_decimal": "284",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 284,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "G20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/05/\"&$A$12,Base!C:C,\"<=31/05/\"&$A$12)",
+      "cached": 174,
+      "recomputed": 174,
+      "recomputed_exact_decimal": "174",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 174,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "H20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/06/\"&$A$12,Base!C:C,\"<=30/06/\"&$A$12)",
+      "cached": 211,
+      "recomputed": 211,
+      "recomputed_exact_decimal": "211",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 211,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "I20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/07/\"&$A$12,Base!C:C,\"<=31/07/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "J20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/08/\"&$A$12,Base!C:C,\"<=31/08/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "K20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/09/\"&$A$12,Base!C:C,\"<=30/09/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "L20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/10/\"&$A$12,Base!C:C,\"<=31/10/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "M20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/11/\"&$A$12,Base!C:C,\"<=30/11/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "N20",
+      "source_formula": "=COUNTIFS(Base!C:C,\">=01/12/\"&$A$12,Base!C:C,\"<=31/12/\"&$A$12)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B21",
+      "source_formula": "=SUM(B18:B20)",
+      "cached": 18483,
+      "recomputed": 18483,
+      "recomputed_exact_decimal": "18483",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 18483,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B4",
+      "source_formula": "=KPI_1!B4",
+      "cached": "Belgium",
+      "recomputed": "Belgium",
+      "cached_comparison": "match",
+      "runtime_value": "Belgium",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G4",
+      "source_formula": "=KPI_1!G4",
+      "cached": "2026-06-30T00:00:00",
+      "recomputed": "2026-06-30T00:00:00",
+      "recomputed_exact_decimal": "46203.0",
+      "cached_comparison": "match",
+      "runtime_value": "2026-06-30T00:00:00",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B5",
+      "source_formula": "=KPI_1!B5",
+      "cached": "EUR",
+      "recomputed": "EUR",
+      "cached_comparison": "match",
+      "runtime_value": "EUR",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C10",
+      "source_formula": "=KPI_1!A10",
+      "cached": "<2025",
+      "recomputed": "<2025",
+      "cached_comparison": "match",
+      "runtime_value": "<2025",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D10",
+      "source_formula": "=KPI_1!A11",
+      "cached": 2025,
+      "recomputed": 2025,
+      "recomputed_exact_decimal": "2025",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 2025,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E10",
+      "source_formula": "=KPI_1!A12",
+      "cached": 2026,
+      "recomputed": 2026,
+      "recomputed_exact_decimal": "2026",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 2026,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B11",
+      "source_formula": "=SUM(C11:E11)",
+      "cached": 8275405.310000002,
+      "recomputed": 8275405.31,
+      "recomputed_exact_decimal": "8275405.31",
+      "cached_comparison": "match",
+      "difference_from_cached": -2e-09,
+      "runtime_value": 8275405.31,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C11",
+      "source_formula": "=KPI_1!B10",
+      "cached": 2564338.380000002,
+      "recomputed": 2564338.38,
+      "recomputed_exact_decimal": "2564338.38",
+      "cached_comparison": "match",
+      "difference_from_cached": -2e-09,
+      "runtime_value": 2564338.38,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D11",
+      "source_formula": "=KPI_1!B11",
+      "cached": 5066205.76,
+      "recomputed": 5066205.76,
+      "recomputed_exact_decimal": "5066205.76",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 5066205.76,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E11",
+      "source_formula": "=KPI_1!B12",
+      "cached": 644861.17,
+      "recomputed": 644861.17,
+      "recomputed_exact_decimal": "644861.17",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 644861.17,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B12",
+      "source_formula": "=SUM(C12:E12)",
+      "cached": 8161174.120000001,
+      "recomputed": 8161174.12,
+      "recomputed_exact_decimal": "8161174.12",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-09,
+      "runtime_value": 8161174.12,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C12",
+      "source_formula": "=SUM(C13:C15)",
+      "cached": 2563946.140000002,
+      "recomputed": 2563946.14,
+      "recomputed_exact_decimal": "2563946.14",
+      "cached_comparison": "match",
+      "difference_from_cached": -2e-09,
+      "runtime_value": 2563946.14,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D12",
+      "source_formula": "=SUM(D13:D15)",
+      "cached": 5064517.289999999,
+      "recomputed": 5064517.29,
+      "recomputed_exact_decimal": "5064517.29",
+      "cached_comparison": "match",
+      "difference_from_cached": 1e-09,
+      "runtime_value": 5064517.29,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E12",
+      "source_formula": "=SUM(E13:E15)",
+      "cached": 532710.6899999998,
+      "recomputed": 532710.69,
+      "recomputed_exact_decimal": "532710.69",
+      "cached_comparison": "match",
+      "difference_from_cached": 2e-10,
+      "runtime_value": 532710.69,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B13",
+      "source_formula": "=SUM(C13:E13)",
+      "cached": 8161174.120000001,
+      "recomputed": 8161174.12,
+      "recomputed_exact_decimal": "8161174.12",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-09,
+      "runtime_value": 8161174.12,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C13",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$E:$E,\"Refund_C\",Base!$C:$C,\"<01/01/\"&D10)",
+      "cached": 2563946.140000002,
+      "recomputed": 2563946.14,
+      "recomputed_exact_decimal": "2563946.14",
+      "cached_comparison": "match",
+      "difference_from_cached": -2e-09,
+      "runtime_value": 2563946.14,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D13",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$E:$E,\"Refund_C\",Base!$C:$C,\">=01/01/\"&D10,Base!$C:$C,\"<=31/12/\"&D10)",
+      "cached": 5064517.289999999,
+      "recomputed": 5064517.29,
+      "recomputed_exact_decimal": "5064517.29",
+      "cached_comparison": "match",
+      "difference_from_cached": 1e-09,
+      "runtime_value": 5064517.29,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E13",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$E:$E,\"Refund_C\",Base!$C:$C,\">=01/01/\"&E10,Base!$C:$C,\"<=31/12/\"&E10)",
+      "cached": 532710.6899999998,
+      "recomputed": 532710.69,
+      "recomputed_exact_decimal": "532710.69",
+      "cached_comparison": "match",
+      "difference_from_cached": 2e-10,
+      "runtime_value": 532710.69,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B14",
+      "source_formula": "=SUM(C14:E14)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C14",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$E:$E,\"Refund_A\",Base!$C:$C,\"<01/12/\"&D10)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D14",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$E:$E,\"Refund_A\",Base!$C:$C,\">=01/01/\"&D10,Base!$C:$C,\"<=31/12/\"&D10)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E14",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$E:$E,\"Refund_A\",Base!$C:$C,\">=01/01/\"&E10,Base!$C:$C,\"<=31/12/\"&E10)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B15",
+      "source_formula": "=SUM(C15:E15)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C15",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$E:$E,\"No refund\",Base!$C:$C,\"<01/01/\"&D10)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D15",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$E:$E,\"No refund\",Base!$C:$C,\">=01/01/\"&D10,Base!$C:$C,\"<=31/12/\"&D10)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E15",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$E:$E,\"No refund\",Base!$C:$C,\">=01/01/\"&E10,Base!$C:$C,\"<=31/12/\"&E10)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B16",
+      "source_formula": "=B12/B11",
+      "cached": 0.9861963026920307,
+      "recomputed": 0.986196302692031,
+      "recomputed_exact_decimal": "0.9861963026920309236188940213",
+      "cached_comparison": "match",
+      "difference_from_cached": 2.236188940213e-16,
+      "runtime_value": 0.986196302692031,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C16",
+      "source_formula": "=C12/C11",
+      "cached": 0.9998470404674128,
+      "recomputed": 0.9998470404674129,
+      "recomputed_exact_decimal": "0.9998470404674128848783209336",
+      "cached_comparison": "match",
+      "difference_from_cached": 8.48783209336e-17,
+      "runtime_value": 0.9998470404674129,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D16",
+      "source_formula": "=D12/D11",
+      "cached": 0.999666719024061,
+      "recomputed": 0.9996667190240611,
+      "recomputed_exact_decimal": "0.9996667190240611151174404728",
+      "cached_comparison": "match",
+      "difference_from_cached": 1.151174404728e-16,
+      "runtime_value": 0.9996667190240611,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E16",
+      "source_formula": "=E12/E11",
+      "cached": 0.8260858534868828,
+      "recomputed": 0.8260858534868831,
+      "recomputed_exact_decimal": "0.8260858534868830759340029731",
+      "cached_comparison": "match",
+      "difference_from_cached": 2.759340029731e-16,
+      "runtime_value": 0.8260858534868831,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B17",
+      "source_formula": "=SUM(C17:E17)",
+      "cached": 114231.19000000111,
+      "recomputed": 114231.19,
+      "recomputed_exact_decimal": "114231.19",
+      "cached_comparison": "match",
+      "difference_from_cached": -1.11e-09,
+      "runtime_value": 114231.19,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C17",
+      "source_formula": "=C11-C12",
+      "cached": 392.2400000002235,
+      "recomputed": 392.24,
+      "recomputed_exact_decimal": "392.24",
+      "cached_comparison": "match",
+      "difference_from_cached": -2.235e-10,
+      "runtime_value": 392.24,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D17",
+      "source_formula": "=D11-D12",
+      "cached": 1688.4700000006706,
+      "recomputed": 1688.47,
+      "recomputed_exact_decimal": "1688.47",
+      "cached_comparison": "match",
+      "difference_from_cached": -6.706e-10,
+      "runtime_value": 1688.47,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E17",
+      "source_formula": "=E11-E12",
+      "cached": 112150.48000000021,
+      "recomputed": 112150.48,
+      "recomputed_exact_decimal": "112150.48",
+      "cached_comparison": "match",
+      "difference_from_cached": -2.1e-10,
+      "runtime_value": 112150.48,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B18",
+      "source_formula": "=B17/B11",
+      "cached": 0.013803697307969206,
+      "recomputed": 0.013803697307969076,
+      "recomputed_exact_decimal": "0.01380369730796907638110597872",
+      "cached_comparison": "match",
+      "difference_from_cached": -1.2961889402128e-16,
+      "runtime_value": 0.013803697307969076,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C18",
+      "source_formula": "=C17/C11",
+      "cached": 0.00015295953258720216,
+      "recomputed": 0.00015295953258711513,
+      "recomputed_exact_decimal": "0.0001529595325871151216790663953",
+      "cached_comparison": "match",
+      "difference_from_cached": -8.70383209336047e-17,
+      "runtime_value": 0.00015295953258711513,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D18",
+      "source_formula": "=D17/D11",
+      "cached": 0.00033328097593901724,
+      "recomputed": 0.00033328097593888486,
+      "recomputed_exact_decimal": "0.0003332809759388848825595271519",
+      "cached_comparison": "match",
+      "difference_from_cached": -1.323574404728481e-16,
+      "runtime_value": 0.00033328097593888486,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E18",
+      "source_formula": "=E17/E11",
+      "cached": 0.17391414651311723,
+      "recomputed": 0.17391414651311693,
+      "recomputed_exact_decimal": "0.1739141465131169240659970269",
+      "cached_comparison": "match",
+      "difference_from_cached": -3.059340029731e-16,
+      "runtime_value": 0.17391414651311693,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C21",
+      "source_formula": "=(C20-C17)/C11",
+      "cached": -0.00015295953258720216,
+      "recomputed": -0.00015295953258711513,
+      "recomputed_exact_decimal": "-0.0001529595325871151216790663953",
+      "cached_comparison": "match",
+      "difference_from_cached": 8.70383209336047e-17,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D21",
+      "source_formula": "=(D20-D17)/D11",
+      "cached": -0.00033328097593901724,
+      "recomputed": -0.00033328097593888486,
+      "recomputed_exact_decimal": "-0.0003332809759388848825595271519",
+      "cached_comparison": "match",
+      "difference_from_cached": 1.323574404728481e-16,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E21",
+      "source_formula": "=-(E17-C38-E20)/(E11-C27)",
+      "cached": -0.014447918382606888,
+      "recomputed": -0.014447918382606619,
+      "recomputed_exact_decimal": "-0.01444791838260661842572065038",
+      "cached_comparison": "match",
+      "difference_from_cached": 2.6957427934962e-16,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C26",
+      "source_formula": "=G4",
+      "cached": "2026-06-30T00:00:00",
+      "recomputed": "2026-06-30T00:00:00",
+      "recomputed_exact_decimal": "46203.0",
+      "cached_comparison": "match",
+      "runtime_value": "2026-06-30T00:00:00",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D26",
+      "source_formula": "=EDATE(C26,-1)",
+      "cached": "2026-05-30T00:00:00",
+      "recomputed": "2026-05-30T00:00:00",
+      "recomputed_exact_decimal": "46172.0",
+      "cached_comparison": "match",
+      "runtime_value": "2026-05-30T00:00:00",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E26",
+      "source_formula": "=EDATE(D26,-1)",
+      "cached": "2026-04-30T00:00:00",
+      "recomputed": "2026-04-30T00:00:00",
+      "recomputed_exact_decimal": "46142.0",
+      "cached_comparison": "match",
+      "runtime_value": "2026-04-30T00:00:00",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F26",
+      "source_formula": "=EDATE(E26,-1)",
+      "cached": "2026-03-30T00:00:00",
+      "recomputed": "2026-03-30T00:00:00",
+      "recomputed_exact_decimal": "46111.0",
+      "cached_comparison": "match",
+      "runtime_value": "2026-03-30T00:00:00",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G26",
+      "source_formula": "=EDATE(F26,-1)",
+      "cached": "2026-02-28T00:00:00",
+      "recomputed": "2026-02-28T00:00:00",
+      "recomputed_exact_decimal": "46081.0",
+      "cached_comparison": "match",
+      "runtime_value": "2026-02-28T00:00:00",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H26",
+      "source_formula": "=EDATE(G26,-1)",
+      "cached": "2026-01-28T00:00:00",
+      "recomputed": "2026-01-28T00:00:00",
+      "recomputed_exact_decimal": "46050.0",
+      "cached_comparison": "match",
+      "runtime_value": "2026-01-28T00:00:00",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B27",
+      "source_formula": "=SUM(C27:H27)",
+      "cached": 644861.17,
+      "recomputed": 644861.17,
+      "recomputed_exact_decimal": "644861.17",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 644861.17,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C27",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E7,Base!$C:$C,\"<=\"&'Date calculation'!F7)",
+      "cached": 104341.09000000007,
+      "recomputed": 104341.09,
+      "recomputed_exact_decimal": "104341.09",
+      "cached_comparison": "match",
+      "difference_from_cached": -7e-11,
+      "runtime_value": 104341.09,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D27",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E8,Base!$C:$C,\"<=\"&'Date calculation'!F8)",
+      "cached": 68163.69,
+      "recomputed": 68163.69,
+      "recomputed_exact_decimal": "68163.69",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 68163.69,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E27",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E9,Base!$C:$C,\"<=\"&'Date calculation'!F9)",
+      "cached": 102830.34000000001,
+      "recomputed": 102830.34,
+      "recomputed_exact_decimal": "102830.34",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-11,
+      "runtime_value": 102830.34,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F27",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E10,Base!$C:$C,\"<=\"&'Date calculation'!F10)",
+      "cached": 142846.2599999999,
+      "recomputed": 142846.26,
+      "recomputed_exact_decimal": "142846.26",
+      "cached_comparison": "match",
+      "difference_from_cached": 1e-10,
+      "runtime_value": 142846.26,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G27",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E11,Base!$C:$C,\"<=\"&'Date calculation'!F11)",
+      "cached": 112468.17,
+      "recomputed": 112468.17,
+      "recomputed_exact_decimal": "112468.17",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 112468.17,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H27",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E12,Base!$C:$C,\"<=\"&'Date calculation'!F12)",
+      "cached": 114211.62000000001,
+      "recomputed": 114211.62,
+      "recomputed_exact_decimal": "114211.62",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-11,
+      "runtime_value": 114211.62,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B28",
+      "source_formula": "=SUM(C28:H28)",
+      "cached": 1378,
+      "recomputed": 1378,
+      "recomputed_exact_decimal": "1378",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 1378,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C28",
+      "source_formula": "=COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E7)-COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E6)",
+      "cached": 211,
+      "recomputed": 211,
+      "recomputed_exact_decimal": "211",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 211,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D28",
+      "source_formula": "=COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E8)-COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E7)",
+      "cached": 174,
+      "recomputed": 174,
+      "recomputed_exact_decimal": "174",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 174,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E28",
+      "source_formula": "=COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E9)-COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E8)",
+      "cached": 284,
+      "recomputed": 284,
+      "recomputed_exact_decimal": "284",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 284,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F28",
+      "source_formula": "=COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E10)-COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E9)",
+      "cached": 290,
+      "recomputed": 290,
+      "recomputed_exact_decimal": "290",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 290,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G28",
+      "source_formula": "=COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E11)-COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E10)",
+      "cached": 238,
+      "recomputed": 238,
+      "recomputed_exact_decimal": "238",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 238,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H28",
+      "source_formula": "=COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E12)-COUNTIF(Base!$C:$C,\">=\"&'Date calculation'!E11)",
+      "cached": 181,
+      "recomputed": 181,
+      "recomputed_exact_decimal": "181",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 181,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B30",
+      "source_formula": "=SUM(C30:H30)",
+      "cached": 532710.69,
+      "recomputed": 532710.69,
+      "recomputed_exact_decimal": "532710.69",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C30",
+      "source_formula": "=SUM(C33:C35)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D30",
+      "source_formula": "=SUM(D33:D35)",
+      "cached": 64231.55999999997,
+      "recomputed": 64231.56,
+      "recomputed_exact_decimal": "64231.56",
+      "cached_comparison": "match",
+      "difference_from_cached": 3e-11,
+      "runtime_value": 64231.56,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E30",
+      "source_formula": "=SUM(E33:E35)",
+      "cached": 102830.34000000001,
+      "recomputed": 102830.34,
+      "recomputed_exact_decimal": "102830.34",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-11,
+      "runtime_value": 102830.34,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F30",
+      "source_formula": "=SUM(F33:F35)",
+      "cached": 138969.25999999995,
+      "recomputed": 138969.26,
+      "recomputed_exact_decimal": "138969.26",
+      "cached_comparison": "match",
+      "difference_from_cached": 5e-11,
+      "runtime_value": 138969.26,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G30",
+      "source_formula": "=SUM(G33:G35)",
+      "cached": 112467.91,
+      "recomputed": 112467.91,
+      "recomputed_exact_decimal": "112467.91",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H30",
+      "source_formula": "=SUM(H33:H35)",
+      "cached": 114211.62000000001,
+      "recomputed": 114211.62,
+      "recomputed_exact_decimal": "114211.62",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-11,
+      "runtime_value": 114211.62,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C31",
+      "source_formula": "=C28-COUNTIFS(Base!$C:$C,\">=\"&'Date calculation'!E7,Base!$C:$C,\"<=\"&'Date calculation'!F7,Base!$E:$E,\"\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D31",
+      "source_formula": "=D28-COUNTIFS(Base!$C:$C,\">=\"&'Date calculation'!E8,Base!$C:$C,\"<=\"&'Date calculation'!F8,Base!$E:$E,\"\")",
+      "cached": 154,
+      "recomputed": 154,
+      "recomputed_exact_decimal": "154",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 154,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E31",
+      "source_formula": "=E28-COUNTIFS(Base!$C:$C,\">=\"&'Date calculation'!E9,Base!$C:$C,\"<=\"&'Date calculation'!F9,Base!$E:$E,\"\")",
+      "cached": 284,
+      "recomputed": 284,
+      "recomputed_exact_decimal": "284",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 284,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F31",
+      "source_formula": "=F28-COUNTIFS(Base!$C:$C,\">=\"&'Date calculation'!E10,Base!$C:$C,\"<=\"&'Date calculation'!F10,Base!$E:$E,\"\")",
+      "cached": 288,
+      "recomputed": 288,
+      "recomputed_exact_decimal": "288",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 288,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G31",
+      "source_formula": "=G28-COUNTIFS(Base!$C:$C,\">=\"&'Date calculation'!E11,Base!$C:$C,\"<=\"&'Date calculation'!F11,Base!$E:$E,\"\")",
+      "cached": 237,
+      "recomputed": 237,
+      "recomputed_exact_decimal": "237",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 237,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H31",
+      "source_formula": "=H28-COUNTIFS(Base!$C:$C,\">=\"&'Date calculation'!E12,Base!$C:$C,\"<=\"&'Date calculation'!F12,Base!$E:$E,\"\")",
+      "cached": 181,
+      "recomputed": 181,
+      "recomputed_exact_decimal": "181",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 181,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B33",
+      "source_formula": "=SUM(C33:H33)",
+      "cached": 532710.69,
+      "recomputed": 532710.69,
+      "recomputed_exact_decimal": "532710.69",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 532710.69,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C33",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E7,Base!$C:$C,\"<=\"&'Date calculation'!F7,Base!$E:$E,\"Refund_C\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D33",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E8,Base!$C:$C,\"<=\"&'Date calculation'!F8,Base!$E:$E,\"Refund_C\")",
+      "cached": 64231.55999999997,
+      "recomputed": 64231.56,
+      "recomputed_exact_decimal": "64231.56",
+      "cached_comparison": "match",
+      "difference_from_cached": 3e-11,
+      "runtime_value": 64231.56,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E33",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E9,Base!$C:$C,\"<=\"&'Date calculation'!F9,Base!$E:$E,\"Refund_C\")",
+      "cached": 102830.34000000001,
+      "recomputed": 102830.34,
+      "recomputed_exact_decimal": "102830.34",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-11,
+      "runtime_value": 102830.34,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F33",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E10,Base!$C:$C,\"<=\"&'Date calculation'!F10,Base!$E:$E,\"Refund_C\")",
+      "cached": 138969.25999999995,
+      "recomputed": 138969.26,
+      "recomputed_exact_decimal": "138969.26",
+      "cached_comparison": "match",
+      "difference_from_cached": 5e-11,
+      "runtime_value": 138969.26,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G33",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E11,Base!$C:$C,\"<=\"&'Date calculation'!F11,Base!$E:$E,\"Refund_C\")",
+      "cached": 112467.91,
+      "recomputed": 112467.91,
+      "recomputed_exact_decimal": "112467.91",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 112467.91,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H33",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E12,Base!$C:$C,\"<=\"&'Date calculation'!F12,Base!$E:$E,\"Refund_C\")",
+      "cached": 114211.62000000001,
+      "recomputed": 114211.62,
+      "recomputed_exact_decimal": "114211.62",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-11,
+      "runtime_value": 114211.62,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B34",
+      "source_formula": "=SUM(C34:H34)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C34",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E7,Base!$C:$C,\"<=\"&'Date calculation'!F7,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D34",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E8,Base!$C:$C,\"<=\"&'Date calculation'!F8,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E34",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E9,Base!$C:$C,\"<=\"&'Date calculation'!F9,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F34",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E10,Base!$C:$C,\"<=\"&'Date calculation'!F10,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H34",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E12,Base!$C:$C,\"<=\"&'Date calculation'!F12,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B35",
+      "source_formula": "=SUM(C35:H35)",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C35",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E7,Base!$C:$C,\"<=\"&'Date calculation'!F7,Base!$E:$E,\"No Refund\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D35",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E8,Base!$C:$C,\"<=\"&'Date calculation'!F8,Base!$E:$E,\"No Refund\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E35",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E9,Base!$C:$C,\"<=\"&'Date calculation'!F9,Base!$E:$E,\"No Refund\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F35",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E10,Base!$C:$C,\"<=\"&'Date calculation'!F10,Base!$E:$E,\"No Refund\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G35",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E11,Base!$C:$C,\"<=\"&'Date calculation'!F11,Base!$E:$E,\"No Refund\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H35",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=\"&'Date calculation'!E12,Base!$C:$C,\"<=\"&'Date calculation'!F12,Base!$E:$E,\"No Refund\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C36",
+      "source_formula": "=C30/C27",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0E+2",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D36",
+      "source_formula": "=D30/D27",
+      "cached": 0.9423134222927187,
+      "recomputed": 0.9423134222927192,
+      "recomputed_exact_decimal": "0.9423134222927191881777527009",
+      "cached_comparison": "match",
+      "difference_from_cached": 4.881777527009e-16,
+      "runtime_value": 0.9423134222927192,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E36",
+      "source_formula": "=E30/E27",
+      "cached": 1,
+      "recomputed": 1,
+      "recomputed_exact_decimal": "1",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 1,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F36",
+      "source_formula": "=F30/F27",
+      "cached": 0.9728589323934701,
+      "recomputed": 0.9728589323934698,
+      "recomputed_exact_decimal": "0.9728589323934697345243760670",
+      "cached_comparison": "match",
+      "difference_from_cached": -3.65475623933e-16,
+      "runtime_value": 0.9728589323934698,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G36",
+      "source_formula": "=G30/G27",
+      "cached": 0.9999976882348135,
+      "recomputed": 0.9999976882348135,
+      "recomputed_exact_decimal": "0.9999976882348134587768254787",
+      "cached_comparison": "match",
+      "difference_from_cached": -4.12231745213e-17,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H36",
+      "source_formula": "=H30/H27",
+      "cached": 1,
+      "recomputed": 1,
+      "recomputed_exact_decimal": "1",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 1,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C37",
+      "source_formula": "=C31/C28",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D37",
+      "source_formula": "=D31/D28",
+      "cached": 0.8850574712643678,
+      "recomputed": 0.8850574712643678,
+      "recomputed_exact_decimal": "0.8850574712643678160919540230",
+      "cached_comparison": "match",
+      "difference_from_cached": 1.6091954023e-17,
+      "runtime_value": 0.8850574712643678,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E37",
+      "source_formula": "=E31/E28",
+      "cached": 1,
+      "recomputed": 1,
+      "recomputed_exact_decimal": "1",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 1,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F37",
+      "source_formula": "=F31/F28",
+      "cached": 0.993103448275862,
+      "recomputed": 0.993103448275862,
+      "recomputed_exact_decimal": "0.9931034482758620689655172414",
+      "cached_comparison": "match",
+      "difference_from_cached": 6.89655172414e-17,
+      "runtime_value": 0.993103448275862,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G37",
+      "source_formula": "=G31/G28",
+      "cached": 0.9957983193277311,
+      "recomputed": 0.9957983193277311,
+      "recomputed_exact_decimal": "0.9957983193277310924369747899",
+      "cached_comparison": "match",
+      "difference_from_cached": -7.5630252101e-18,
+      "runtime_value": 0.9957983193277311,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H37",
+      "source_formula": "=H31/H28",
+      "cached": 1,
+      "recomputed": 1,
+      "recomputed_exact_decimal": "1",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 1,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B38",
+      "source_formula": "=B27-B30",
+      "cached": 112150.4800000001,
+      "recomputed": 112150.48,
+      "recomputed_exact_decimal": "112150.48",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-10,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C38",
+      "source_formula": "=C27-C30",
+      "cached": 104341.09000000007,
+      "recomputed": 104341.09,
+      "recomputed_exact_decimal": "104341.09",
+      "cached_comparison": "match",
+      "difference_from_cached": -7e-11,
+      "runtime_value": 104341.09,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D38",
+      "source_formula": "=D27-D30",
+      "cached": 3932.1300000000338,
+      "recomputed": 3932.13,
+      "recomputed_exact_decimal": "3932.13",
+      "cached_comparison": "match",
+      "difference_from_cached": -3.38e-11,
+      "runtime_value": 3932.13,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E38",
+      "source_formula": "=E27-E30",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0.00",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F38",
+      "source_formula": "=F27-F30",
+      "cached": 3876.999999999942,
+      "recomputed": 3877,
+      "recomputed_exact_decimal": "3877.00",
+      "cached_comparison": "match",
+      "difference_from_cached": 5.8e-11,
+      "runtime_value": 3877,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G38",
+      "source_formula": "=G27-G30",
+      "cached": 0.2599999999947613,
+      "recomputed": 0.26,
+      "recomputed_exact_decimal": "0.26",
+      "cached_comparison": "match",
+      "difference_from_cached": 5.2387e-12,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H38",
+      "source_formula": "=H27-H30",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0.00",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B39",
+      "source_formula": "=SUM(C39:H39)",
+      "cached": 234,
+      "recomputed": 234,
+      "recomputed_exact_decimal": "234",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 234,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C39",
+      "source_formula": "=C28-C31",
+      "cached": 211,
+      "recomputed": 211,
+      "recomputed_exact_decimal": "211",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 211,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D39",
+      "source_formula": "=D28-D31",
+      "cached": 20,
+      "recomputed": 20,
+      "recomputed_exact_decimal": "20",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 20,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E39",
+      "source_formula": "=E28-E31",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F39",
+      "source_formula": "=F28-F31",
+      "cached": 2,
+      "recomputed": 2,
+      "recomputed_exact_decimal": "2",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 2,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G39",
+      "source_formula": "=G28-G31",
+      "cached": 1,
+      "recomputed": 1,
+      "recomputed_exact_decimal": "1",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 1,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H39",
+      "source_formula": "=H28-H31",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B40",
+      "source_formula": "=B38/B27",
+      "cached": 0.17391414651311707,
+      "recomputed": 0.17391414651311693,
+      "recomputed_exact_decimal": "0.1739141465131169240659970269",
+      "cached_comparison": "match",
+      "difference_from_cached": -1.459340029731e-16,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C40",
+      "source_formula": "=C38/C27",
+      "cached": 1,
+      "recomputed": 1,
+      "recomputed_exact_decimal": "1",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 1,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "D40",
+      "source_formula": "=D38/D27",
+      "cached": 0.057686577707281306,
+      "recomputed": 0.05768657770728081,
+      "recomputed_exact_decimal": "0.05768657770728081182224729911",
+      "cached_comparison": "match",
+      "difference_from_cached": -4.9417775270089e-16,
+      "runtime_value": 0.05768657770728081,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "E40",
+      "source_formula": "=E38/E27",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F40",
+      "source_formula": "=F38/F27",
+      "cached": 0.02714106760652988,
+      "recomputed": 0.027141067606530265,
+      "recomputed_exact_decimal": "0.02714106760653026547562393303",
+      "cached_comparison": "match",
+      "difference_from_cached": 3.8547562393303e-16,
+      "runtime_value": 0.027141067606530265,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G40",
+      "source_formula": "=G38/G27",
+      "cached": 2.3117651864946437e-06,
+      "recomputed": 2.3117651865412233e-06,
+      "recomputed_exact_decimal": "0.000002311765186541223174521289001",
+      "cached_comparison": "match",
+      "difference_from_cached": 4.6579474521289003e-17,
+      "runtime_comparison": "expected_unavailable",
+      "runtime_status": "unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "H40",
+      "source_formula": "=H38/H27",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "A1",
+      "source_formula": "=KPI_1!B4",
+      "cached": "Belgium",
+      "recomputed": "Belgium",
+      "cached_comparison": "match",
+      "runtime_value": "Belgium",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B1",
+      "source_formula": "=KPI_1!G4",
+      "cached": "2026-06-30T00:00:00",
+      "recomputed": "2026-06-30T00:00:00",
+      "recomputed_exact_decimal": "46203.0",
+      "cached_comparison": "match",
+      "runtime_value": "2026-06-30T00:00:00",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C3",
+      "source_formula": "=B1",
+      "cached": "2026-06-30T00:00:00",
+      "recomputed": "2026-06-30T00:00:00",
+      "recomputed_exact_decimal": "46203.0",
+      "cached_comparison": "match",
+      "runtime_value": "2026-06-30T00:00:00",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C6",
+      "source_formula": "=COUNTIFS(Base!B:B,\">0\", Base!B:B,\"<=1\",Base!E:E,\"\")+COUNTIFS(Base!B:B,\">0\", Base!B:B,\"<=1\",Base!E:E,\"Refund_A\")",
+      "cached": 9,
+      "recomputed": 9,
+      "recomputed_exact_decimal": "9",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 9,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D6",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$B:$B,\"<=1\",Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$B:$B,\"<=1\",Base!$E:$E,\"Refund_A\")",
+      "cached": 3.15,
+      "recomputed": 3.15,
+      "recomputed_exact_decimal": "3.15",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 3.15,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C7",
+      "source_formula": "=COUNTIFS(Base!B:B,\">1\", Base!B:B,\"<=10\",Base!E:E,\"\")+COUNTIFS(Base!B:B,\">1\", Base!B:B,\"<=10\",Base!E:E,\"Refund_A\")",
+      "cached": 11,
+      "recomputed": 11,
+      "recomputed_exact_decimal": "11",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 11,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D7",
+      "source_formula": "=SUMIFS(Base!B:B,Base!B:B,\">1\",Base!B:B,\"<=10\",Base!E:E,\"\")+SUMIFS(Base!B:B,Base!B:B,\">1\",Base!B:B,\"<=10\",Base!E:E,\"Refund_A\")",
+      "cached": 56.98,
+      "recomputed": 56.98,
+      "recomputed_exact_decimal": "56.98",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 56.98,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C8",
+      "source_formula": "=COUNTIFS(Base!B:B,\">10\", Base!B:B,\"<=100\",Base!E:E,\"\")+COUNTIFS(Base!B:B,\">10\", Base!B:B,\"<=100\",Base!E:E,\"Refund_A\")",
+      "cached": 64,
+      "recomputed": 64,
+      "recomputed_exact_decimal": "64",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 64,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D8",
+      "source_formula": "=SUMIFS(Base!B:B,Base!B:B,\">10\",Base!B:B,\"<=100\",Base!E:E,\"\")+SUMIFS(Base!B:B,Base!B:B,\">10\",Base!B:B,\"<=100\",Base!E:E,\"Refund_A\")",
+      "cached": 3146.850000000001,
+      "recomputed": 3146.85,
+      "recomputed_exact_decimal": "3146.85",
+      "cached_comparison": "match",
+      "difference_from_cached": -1e-12,
+      "runtime_value": 3146.85,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C9",
+      "source_formula": "=COUNTIFS(Base!B:B,\">100\", Base!B:B,\"<=1000\",Base!E:E,\"\")+COUNTIFS(Base!B:B,\">100\", Base!B:B,\"<=1000\",Base!E:E,\"Refund_A\")",
+      "cached": 145,
+      "recomputed": 145,
+      "recomputed_exact_decimal": "145",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 145,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D9",
+      "source_formula": "=SUMIFS(Base!B:B,Base!B:B,\">100\",Base!B:B,\"<=1000\",Base!E:E,\"\")+SUMIFS(Base!B:B,Base!B:B,\">100\",Base!B:B,\"<=1000\",Base!E:E,\"Refund_A\")",
+      "cached": 44889.03999999999,
+      "recomputed": 44889.04,
+      "recomputed_exact_decimal": "44889.04",
+      "cached_comparison": "match",
+      "difference_from_cached": 1e-11,
+      "runtime_value": 44889.04,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C10",
+      "source_formula": "=COUNTIFS(Base!B:B,\">1000\",Base!E:E,\"\")+COUNTIFS(Base!B:B,\">1000\",Base!E:E,\"Refund_A\")",
+      "cached": 10,
+      "recomputed": 10,
+      "recomputed_exact_decimal": "10",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 10,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D10",
+      "source_formula": "=SUMIFS(Base!B:B,Base!B:B,\">1000\",Base!E:E,\"\")+SUMIFS(Base!B:B,Base!B:B,\">1000\",Base!E:E,\"Refund_A\")",
+      "cached": 66135.17,
+      "recomputed": 66135.17,
+      "recomputed_exact_decimal": "66135.17",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 66135.17,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C11",
+      "source_formula": "=SUM(C6:C10)",
+      "cached": 239,
+      "recomputed": 239,
+      "recomputed_exact_decimal": "239",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 239,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D11",
+      "source_formula": "=SUM(D6:D10)",
+      "cached": 114231.19,
+      "recomputed": 114231.19,
+      "recomputed_exact_decimal": "114231.19",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 114231.19,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C13",
+      "source_formula": "=COUNTIFS(Base!$C:$C,\"<01/01/\"&$B14,Base!$E:$E,\"\")+COUNTIFS(Base!$C:$C,\"<01/01/\"&$B14,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D13",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\"<01/01/\"&$B14,Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$C:$C,\"<01/01/\"&$B14,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C14",
+      "source_formula": "=COUNTIFS(Base!$C:$C,\">=01/01/\"&$B14,Base!$C:$C,\"<=31/12/\"&$B14,Base!$E:$E,\"\")+COUNTIFS(Base!$C:$C,\">=01/01/\"&$B14,Base!$C:$C,\"<=31/12/\"&$B14,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D14",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B14,Base!$C:$C,\"<=31/12/\"&$B14,Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B14,Base!$C:$C,\"<=31/12/\"&$B14,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C15",
+      "source_formula": "=COUNTIFS(Base!$C:$C,\">=01/01/\"&$B15,Base!$C:$C,\"<=31/12/\"&$B15,Base!$E:$E,\"\")+COUNTIFS(Base!$C:$C,\">=01/01/\"&$B15,Base!$C:$C,\"<=31/12/\"&$B15,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D15",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B15,Base!$C:$C,\"<=31/12/\"&$B15,Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B15,Base!$C:$C,\"<=31/12/\"&$B15,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C16",
+      "source_formula": "=COUNTIFS(Base!$C:$C,\">=01/01/\"&$B16,Base!$C:$C,\"<=31/12/\"&$B16,Base!$E:$E,\"\")+COUNTIFS(Base!$C:$C,\">=01/01/\"&$B16,Base!$C:$C,\"<=31/12/\"&$B16,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D16",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B16,Base!$C:$C,\"<=31/12/\"&$B16,Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B16,Base!$C:$C,\"<=31/12/\"&$B16,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C17",
+      "source_formula": "=COUNTIFS(Base!$C:$C,\">=01/01/\"&$B17,Base!$C:$C,\"<=31/12/\"&$B17,Base!$E:$E,\"\")+COUNTIFS(Base!$C:$C,\">=01/01/\"&$B17,Base!$C:$C,\"<=31/12/\"&$B17,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D17",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B17,Base!$C:$C,\"<=31/12/\"&$B17,Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B17,Base!$C:$C,\"<=31/12/\"&$B17,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C18",
+      "source_formula": "=COUNTIFS(Base!$C:$C,\">=01/01/\"&$B18,Base!$C:$C,\"<=31/12/\"&$B18,Base!$E:$E,\"\")+COUNTIFS(Base!$C:$C,\">=01/01/\"&$B18,Base!$C:$C,\"<=31/12/\"&$B18,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D18",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B18,Base!$C:$C,\"<=31/12/\"&$B18,Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B18,Base!$C:$C,\"<=31/12/\"&$B18,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C19",
+      "source_formula": "=COUNTIFS(Base!$C:$C,\">=01/01/\"&$B19,Base!$C:$C,\"<=31/12/\"&$B19,Base!$E:$E,\"\")+COUNTIFS(Base!$C:$C,\">=01/01/\"&$B19,Base!$C:$C,\"<=31/12/\"&$B19,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D19",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B19,Base!$C:$C,\"<=31/12/\"&$B19,Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B19,Base!$C:$C,\"<=31/12/\"&$B19,Base!$E:$E,\"Refund_A\")",
+      "cached": 0,
+      "recomputed": 0,
+      "recomputed_exact_decimal": "0",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 0,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C20",
+      "source_formula": "=COUNTIFS(Base!$C:$C,\">=01/01/\"&$B20,Base!$C:$C,\"<=31/12/\"&$B20,Base!$E:$E,\"\")+COUNTIFS(Base!$C:$C,\">=01/01/\"&$B20,Base!$C:$C,\"<=31/12/\"&$B20,Base!$E:$E,\"Refund_A\")",
+      "cached": 1,
+      "recomputed": 1,
+      "recomputed_exact_decimal": "1",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 1,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D20",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B20,Base!$C:$C,\"<=31/12/\"&$B20,Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B20,Base!$C:$C,\"<=31/12/\"&$B20,Base!$E:$E,\"Refund_A\")",
+      "cached": 392.24,
+      "recomputed": 392.24,
+      "recomputed_exact_decimal": "392.24",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 392.24,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C21",
+      "source_formula": "=COUNTIFS(Base!$C:$C,\">=01/01/\"&$B21,Base!$C:$C,\"<=31/12/\"&$B21,Base!$E:$E,\"\")+COUNTIFS(Base!$C:$C,\">=01/01/\"&$B21,Base!$C:$C,\"<=31/12/\"&$B21,Base!$E:$E,\"Refund_A\")",
+      "cached": 4,
+      "recomputed": 4,
+      "recomputed_exact_decimal": "4",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 4,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D21",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B21,Base!$C:$C,\"<=31/12/\"&$B21,Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B21,Base!$C:$C,\"<=31/12/\"&$B21,Base!$E:$E,\"Refund_A\")",
+      "cached": 1688.47,
+      "recomputed": 1688.47,
+      "recomputed_exact_decimal": "1688.47",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 1688.47,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C22",
+      "source_formula": "=COUNTIFS(Base!$C:$C,\">=01/01/\"&$B22,Base!$C:$C,\"<=31/12/\"&$B22,Base!$E:$E,\"\")+COUNTIFS(Base!$C:$C,\">=01/01/\"&$B22,Base!$C:$C,\"<=31/12/\"&$B22,Base!$E:$E,\"Refund_A\")",
+      "cached": 234,
+      "recomputed": 234,
+      "recomputed_exact_decimal": "234",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 234,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D22",
+      "source_formula": "=SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B22,Base!$C:$C,\"<=31/12/\"&$B22,Base!$E:$E,\"\")+SUMIFS(Base!$B:$B,Base!$C:$C,\">=01/01/\"&$B22,Base!$C:$C,\"<=31/12/\"&$B22,Base!$E:$E,\"Refund_A\")",
+      "cached": 112150.48000000005,
+      "recomputed": 112150.48,
+      "recomputed_exact_decimal": "112150.48",
+      "cached_comparison": "match",
+      "difference_from_cached": -5e-11,
+      "runtime_value": 112150.48,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C23",
+      "source_formula": "=SUM(C13:C22)",
+      "cached": 239,
+      "recomputed": 239,
+      "recomputed_exact_decimal": "239",
+      "cached_comparison": "match",
+      "difference_from_cached": 0,
+      "runtime_value": 239,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D23",
+      "source_formula": "=SUM(D13:D22)",
+      "cached": 114231.19000000006,
+      "recomputed": 114231.19,
+      "recomputed_exact_decimal": "114231.19",
+      "cached_comparison": "match",
+      "difference_from_cached": -6e-11,
+      "runtime_value": 114231.19,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "E6",
+      "source_formula": "=B7+1",
+      "cached": "2026-07-01T00:00:00",
+      "recomputed": "2026-07-01T00:00:00",
+      "recomputed_exact_decimal": "46204.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "B7",
+      "source_formula": "=KPI_1!$G$4",
+      "cached": "2026-06-30T00:00:00",
+      "recomputed": "2026-06-30T00:00:00",
+      "recomputed_exact_decimal": "46203.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "D7",
+      "source_formula": "=EDATE(B7,C7)",
+      "cached": "2026-06-30T00:00:00",
+      "recomputed": "2026-06-30T00:00:00",
+      "recomputed_exact_decimal": "46203.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "E7",
+      "source_formula": "=F8+1",
+      "cached": "2026-06-01T00:00:00",
+      "recomputed": "2026-06-01T00:00:00",
+      "recomputed_exact_decimal": "46174.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "F7",
+      "source_formula": "=EOMONTH(D7,0)",
+      "cached": "2026-06-30T00:00:00",
+      "recomputed": "2026-06-30T00:00:00",
+      "recomputed_exact_decimal": "46203.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "B8",
+      "source_formula": "=F7",
+      "cached": "2026-06-30T00:00:00",
+      "recomputed": "2026-06-30T00:00:00",
+      "recomputed_exact_decimal": "46203.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "D8",
+      "source_formula": "=EDATE(B8,C8)",
+      "cached": "2026-05-30T00:00:00",
+      "recomputed": "2026-05-30T00:00:00",
+      "recomputed_exact_decimal": "46172.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "E8",
+      "source_formula": "=F9+1",
+      "cached": "2026-05-01T00:00:00",
+      "recomputed": "2026-05-01T00:00:00",
+      "recomputed_exact_decimal": "46143.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "F8",
+      "source_formula": "=EOMONTH(D8,0)",
+      "cached": "2026-05-31T00:00:00",
+      "recomputed": "2026-05-31T00:00:00",
+      "recomputed_exact_decimal": "46173.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "B9",
+      "source_formula": "=D8",
+      "cached": "2026-05-30T00:00:00",
+      "recomputed": "2026-05-30T00:00:00",
+      "recomputed_exact_decimal": "46172.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "D9",
+      "source_formula": "=EDATE(B9,C9)",
+      "cached": "2026-04-30T00:00:00",
+      "recomputed": "2026-04-30T00:00:00",
+      "recomputed_exact_decimal": "46142.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "E9",
+      "source_formula": "=F10+1",
+      "cached": "2026-04-01T00:00:00",
+      "recomputed": "2026-04-01T00:00:00",
+      "recomputed_exact_decimal": "46113.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "F9",
+      "source_formula": "=EOMONTH(D9,0)",
+      "cached": "2026-04-30T00:00:00",
+      "recomputed": "2026-04-30T00:00:00",
+      "recomputed_exact_decimal": "46142.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "B10",
+      "source_formula": "=D9",
+      "cached": "2026-04-30T00:00:00",
+      "recomputed": "2026-04-30T00:00:00",
+      "recomputed_exact_decimal": "46142.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "D10",
+      "source_formula": "=EDATE(B10,C10)",
+      "cached": "2026-03-30T00:00:00",
+      "recomputed": "2026-03-30T00:00:00",
+      "recomputed_exact_decimal": "46111.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "E10",
+      "source_formula": "=F11+1",
+      "cached": "2026-03-01T00:00:00",
+      "recomputed": "2026-03-01T00:00:00",
+      "recomputed_exact_decimal": "46082.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "F10",
+      "source_formula": "=EOMONTH(D10,0)",
+      "cached": "2026-03-31T00:00:00",
+      "recomputed": "2026-03-31T00:00:00",
+      "recomputed_exact_decimal": "46112.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "B11",
+      "source_formula": "=D10",
+      "cached": "2026-03-30T00:00:00",
+      "recomputed": "2026-03-30T00:00:00",
+      "recomputed_exact_decimal": "46111.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "D11",
+      "source_formula": "=EDATE(B11,C11)",
+      "cached": "2026-02-28T00:00:00",
+      "recomputed": "2026-02-28T00:00:00",
+      "recomputed_exact_decimal": "46081.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "E11",
+      "source_formula": "=F12+1",
+      "cached": "2026-02-01T00:00:00",
+      "recomputed": "2026-02-01T00:00:00",
+      "recomputed_exact_decimal": "46054.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "F11",
+      "source_formula": "=EOMONTH(D11,0)",
+      "cached": "2026-02-28T00:00:00",
+      "recomputed": "2026-02-28T00:00:00",
+      "recomputed_exact_decimal": "46081.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "B12",
+      "source_formula": "=D11",
+      "cached": "2026-02-28T00:00:00",
+      "recomputed": "2026-02-28T00:00:00",
+      "recomputed_exact_decimal": "46081.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "D12",
+      "source_formula": "=EDATE(B12,C12)",
+      "cached": "2026-01-28T00:00:00",
+      "recomputed": "2026-01-28T00:00:00",
+      "recomputed_exact_decimal": "46050.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "E12",
+      "source_formula": "=F13+1",
+      "cached": "2026-01-01T00:00:00",
+      "recomputed": "2026-01-01T00:00:00",
+      "recomputed_exact_decimal": "46023.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "F12",
+      "source_formula": "=EOMONTH(D12,0)",
+      "cached": "2026-01-31T00:00:00",
+      "recomputed": "2026-01-31T00:00:00",
+      "recomputed_exact_decimal": "46053.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "B13",
+      "source_formula": "=D12",
+      "cached": "2026-01-28T00:00:00",
+      "recomputed": "2026-01-28T00:00:00",
+      "recomputed_exact_decimal": "46050.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "D13",
+      "source_formula": "=EDATE(B13,C13)",
+      "cached": "2025-12-28T00:00:00",
+      "recomputed": "2025-12-28T00:00:00",
+      "recomputed_exact_decimal": "46019.0",
+      "cached_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "F13",
+      "source_formula": "=EOMONTH(D13,0)",
+      "cached": "2025-12-31T00:00:00",
+      "recomputed": "2025-12-31T00:00:00",
+      "recomputed_exact_decimal": "46022.0",
+      "cached_comparison": "match"
+    }
+  ],
+  "constants": [
+    {
+      "sheet": "KPI_1",
+      "cell": "A2",
+      "reference_value": "CELL TO FILL  =>",
+      "runtime_value": "CELL TO FILL  =>",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B4",
+      "reference_value": "Belgium",
+      "runtime_value": "Belgium",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "F4",
+      "reference_value": "Reporting period :",
+      "runtime_value": "Reporting period :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "G4",
+      "reference_value": "2026-06-30T00:00:00",
+      "runtime_value": "2026-06-30T00:00:00",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A5",
+      "reference_value": "Currency :",
+      "runtime_value": "Currency :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B5",
+      "reference_value": "EUR",
+      "runtime_value": "EUR",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A7",
+      "reference_value": "Evolution of Stock in EUR",
+      "runtime_value": "Evolution of Stock in EUR",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "D7",
+      "reference_value": "(if K€ please advise)",
+      "runtime_value": "(if K€ please advise)",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A9",
+      "reference_value": "Vintage",
+      "runtime_value": "Vintage",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B9",
+      "reference_value": "Total",
+      "runtime_value": "Total",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "C9",
+      "reference_value": "Jan.",
+      "runtime_value": "Jan.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "D9",
+      "reference_value": "Feb.",
+      "runtime_value": "Feb.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "E9",
+      "reference_value": "March",
+      "runtime_value": "March",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "F9",
+      "reference_value": "April",
+      "runtime_value": "April",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "G9",
+      "reference_value": "May",
+      "runtime_value": "May",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "H9",
+      "reference_value": "June",
+      "runtime_value": "June",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "I9",
+      "reference_value": "July",
+      "runtime_value": "July",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "J9",
+      "reference_value": "August",
+      "runtime_value": "August",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "K9",
+      "reference_value": "Sept.",
+      "runtime_value": "Sept.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "L9",
+      "reference_value": "Oct",
+      "runtime_value": "Oct",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "M9",
+      "reference_value": "Nov.",
+      "runtime_value": "Nov.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "N9",
+      "reference_value": "Dec.",
+      "runtime_value": "Dec.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A12",
+      "reference_value": 2026,
+      "runtime_value": 2026,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A13",
+      "reference_value": "Total",
+      "runtime_value": "Total",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A15",
+      "reference_value": "Evolution of Stock in number of contracts",
+      "runtime_value": "Evolution of Stock in number of contracts",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A17",
+      "reference_value": "Vintage",
+      "runtime_value": "Vintage",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "B17",
+      "reference_value": "Total",
+      "runtime_value": "Total",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "C17",
+      "reference_value": "Jan.",
+      "runtime_value": "Jan.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "D17",
+      "reference_value": "Feb.",
+      "runtime_value": "Feb.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "E17",
+      "reference_value": "March",
+      "runtime_value": "March",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "F17",
+      "reference_value": "April",
+      "runtime_value": "April",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "G17",
+      "reference_value": "May",
+      "runtime_value": "May",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "H17",
+      "reference_value": "June",
+      "runtime_value": "June",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "I17",
+      "reference_value": "July",
+      "runtime_value": "July",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "J17",
+      "reference_value": "Aug.",
+      "runtime_value": "Aug.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "K17",
+      "reference_value": "Sept.",
+      "runtime_value": "Sept.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "L17",
+      "reference_value": "Oct",
+      "runtime_value": "Oct",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "M17",
+      "reference_value": "Nov.",
+      "runtime_value": "Nov.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "N17",
+      "reference_value": "Dec.",
+      "runtime_value": "Dec.",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_1",
+      "cell": "A21",
+      "reference_value": "Total",
+      "runtime_value": "Total",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A2",
+      "reference_value": "=> CELL TO FILL",
+      "runtime_value": "=> CELL TO FILL",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A4",
+      "reference_value": "Country :",
+      "runtime_value": "Country :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F4",
+      "reference_value": "Reporting period :",
+      "runtime_value": "Reporting period :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A5",
+      "reference_value": "Currency :",
+      "runtime_value": "Currency :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A7",
+      "reference_value": "1)   Efficiency on stock by vintage",
+      "runtime_value": "1)   Efficiency on stock by vintage",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "C7",
+      "reference_value": "(if K€ please advise)",
+      "runtime_value": "(if K€ please advise)",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A9",
+      "reference_value": "Global view",
+      "runtime_value": "Global view",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B9",
+      "reference_value": "Stock by vintage",
+      "runtime_value": "Stock by vintage",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B10",
+      "reference_value": "Total",
+      "runtime_value": "Total",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A11",
+      "reference_value": "Total amount of Credit balances            (1)",
+      "runtime_value": "Total amount of Credit balances            (1)",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A12",
+      "reference_value": "Contracts processed :    (2)",
+      "runtime_value": "Contracts processed :    (2)",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A13",
+      "reference_value": "With client refund:",
+      "runtime_value": "With client refund:",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A14",
+      "reference_value": "With public authorities refund:",
+      "runtime_value": "With public authorities refund:",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A15",
+      "reference_value": "Without refund:",
+      "runtime_value": "Without refund:",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A16",
+      "reference_value": "Efficiency %",
+      "runtime_value": "Efficiency %",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A17",
+      "reference_value": "Expected amount to be processed (3)=(1)-(2)",
+      "runtime_value": "Expected amount to be processed (3)=(1)-(2)",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A18",
+      "reference_value": "% of stock to be processed",
+      "runtime_value": "% of stock to be processed",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B20",
+      "reference_value": "Reminder Stock to be processed M-1",
+      "runtime_value": "Reminder Stock to be processed M-1",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B21",
+      "reference_value": "% of Stock processed during the period:",
+      "runtime_value": "% of Stock processed during the period:",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A23",
+      "reference_value": "2)   Efficiency on flows breakdown by month for rolling semester",
+      "runtime_value": "2)   Efficiency on flows breakdown by month for rolling semester",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "F23",
+      "reference_value": "Excluding current period",
+      "runtime_value": "Excluding current period",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A25",
+      "reference_value": "View by month",
+      "runtime_value": "View by month",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B25",
+      "reference_value": "Monthly new flow of positive balances on rolling semester basis",
+      "runtime_value": "Monthly new flow of positive balances on rolling semester basis",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "B26",
+      "reference_value": "Total",
+      "runtime_value": "Total",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A27",
+      "reference_value": "Monthly flow in EUR",
+      "runtime_value": "Monthly flow in EUR",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A28",
+      "reference_value": "Monthly flow in nbr",
+      "runtime_value": "Monthly flow in nbr",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A30",
+      "reference_value": "Contracts processed in EUR :",
+      "runtime_value": "Contracts processed in EUR :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A31",
+      "reference_value": "Contracts processed in nbr :",
+      "runtime_value": "Contracts processed in nbr :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A32",
+      "reference_value": "       Breakdown contracts processed in EUR :",
+      "runtime_value": "       Breakdown contracts processed in EUR :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A33",
+      "reference_value": "With client refund:",
+      "runtime_value": "With client refund:",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A34",
+      "reference_value": "With public authorities refund:",
+      "runtime_value": "With public authorities refund:",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "G34",
+      "reference_value": 0,
+      "runtime_comparison": "expected_unavailable"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A35",
+      "reference_value": "Without refund:",
+      "runtime_value": "Without refund:",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A36",
+      "reference_value": "Efficiency % in amount",
+      "runtime_value": "Efficiency % in amount",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A37",
+      "reference_value": "Efficiency % in nbr",
+      "runtime_value": "Efficiency % in nbr",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A38",
+      "reference_value": "New expected credit balance \nto be processed in EUR",
+      "runtime_value": "New expected credit balance \nto be processed in EUR",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A39",
+      "reference_value": "in number of contract :",
+      "runtime_value": "in number of contract :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_2",
+      "cell": "A40",
+      "reference_value": "% of stock to be processed",
+      "runtime_value": "% of stock to be processed",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "A3",
+      "reference_value": "POSITIVE BALANCES",
+      "runtime_value": "POSITIVE BALANCES",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "C4",
+      "reference_value": "Number of contracts",
+      "runtime_value": "Number of contracts",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "D4",
+      "reference_value": "Total Amount\n€",
+      "runtime_value": "Total Amount\n€",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "A6",
+      "reference_value": "By step of amount",
+      "runtime_value": "By step of amount",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B6",
+      "reference_value": "0 - 1 €",
+      "runtime_value": "0 - 1 €",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B7",
+      "reference_value": "1 - 10 €",
+      "runtime_value": "1 - 10 €",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B8",
+      "reference_value": "10 - 100 €",
+      "runtime_value": "10 - 100 €",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B9",
+      "reference_value": "100 - 1 000 €",
+      "runtime_value": "100 - 1 000 €",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B10",
+      "reference_value": "> 1 000 €",
+      "runtime_value": "> 1 000 €",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B11",
+      "reference_value": "Total :",
+      "runtime_value": "Total :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "A13",
+      "reference_value": "By date of Positive balance (1)",
+      "runtime_value": "By date of Positive balance (1)",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B13",
+      "reference_value": "< 2018",
+      "runtime_value": "< 2018",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B14",
+      "reference_value": 2018,
+      "runtime_value": 2018,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B15",
+      "reference_value": 2019,
+      "runtime_value": 2019,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B16",
+      "reference_value": 2020,
+      "runtime_value": 2020,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B17",
+      "reference_value": 2021,
+      "runtime_value": 2021,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B18",
+      "reference_value": 2022,
+      "runtime_value": 2022,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B19",
+      "reference_value": 2023,
+      "runtime_value": 2023,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B20",
+      "reference_value": 2024,
+      "runtime_value": 2024,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B21",
+      "reference_value": 2025,
+      "runtime_value": 2025,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B22",
+      "reference_value": 2026,
+      "runtime_value": 2026,
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "KPI_3",
+      "cell": "B23",
+      "reference_value": "Total :",
+      "runtime_value": "Total :",
+      "runtime_comparison": "match"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "A1",
+      "reference_value": "Please don't update this tab"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "A3",
+      "reference_value": "Automatic calculation of range used for Tab \"KPI_2\""
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "C5",
+      "reference_value": "Steps of calculaton"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "E5",
+      "reference_value": "Date début"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "F5",
+      "reference_value": "Date de fin"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "A7",
+      "reference_value": "Période :"
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "C7",
+      "reference_value": 0
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "C8",
+      "reference_value": -1
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "C9",
+      "reference_value": -1
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "C10",
+      "reference_value": -1
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "C11",
+      "reference_value": -1
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "C12",
+      "reference_value": -1
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "C13",
+      "reference_value": -1
+    },
+    {
+      "sheet": "Date calculation",
+      "cell": "E13",
+      "reference_value": "n/a"
+    }
+  ]
+}

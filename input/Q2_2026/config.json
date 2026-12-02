@@ -1,0 +1,23 @@
+{
+  "schema_version": "3.0",
+  "defaults": {
+    "reporting_date": "2026-06-30",
+    "stock_year": 2026,
+    "amount_unit": "units",
+    "workbook_parameters": true,
+    "workbook_manual_inputs": true
+  },
+  "files": {},
+  "expected_files": [
+    "base/PORTUGAL.xlsx",
+    "base/UK.xlsx"
+  ],
+  "notes": [
+    "Files are classified from actual dependencies, not country filenames or the presence of Base. Known formula/layout profiles are selected automatically.",
+    "Portugal and UK are Base-driven according to the user; their files were not provided or validated. Unknown standard-template formulas are compiled from the actual workbook; unsupported formulas fail visibly.",
+    "workbook_parameters=true reads existing country/currency metadata. Explicit reporting_date and stock_year below are required for Base-only files and checked against full workbook metadata.",
+    "workbook_manual_inputs=true uses reported literal historical/manual values where present, including explicit zeros. Missing values remain unavailable.",
+    "Nordics FX rates are read from its explicitly reported Parameters cells for the reporting date when available. A Base-only Nordics input requires explicit fx_rates in files.",
+    "amount_unit=units explicitly describes raw amounts. No scale conversion is performed; change only when the source scale is confirmed."
+  ]
+}

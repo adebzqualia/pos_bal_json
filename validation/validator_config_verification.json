@@ -1,0 +1,38 @@
+{
+  "status": "passed",
+  "regression": "Custom conversion configuration takes precedence over input/config.json during validation.",
+  "checks": [
+    {
+      "name": "constructor config_path override",
+      "status": "passed",
+      "files_validated": 9,
+      "original_cells_checked": 4393,
+      "differences": 0
+    },
+    {
+      "name": "default configuration deliberately mismatches the custom report list",
+      "status": "passed",
+      "expected_failure": "unprovided_files_list_mismatch"
+    },
+    {
+      "name": "CLI --config relative path resolves from working directory",
+      "status": "passed",
+      "exit_code": 0
+    },
+    {
+      "name": "expected_files entries remain relative to input directory",
+      "status": "passed",
+      "provided_file": "base/GERMANY.xlsx",
+      "unprovided_file": "base/CUSTOM_ONLY.xlsx"
+    },
+    {
+      "name": "explicit nonexistent configuration is rejected",
+      "status": "passed",
+      "error": "FileNotFoundError"
+    }
+  ],
+  "source_inputs_modified": false,
+  "original_report_modified": false,
+  "base_records_read": false,
+  "native_excel_recalculation_performed": false
+}

@@ -1,0 +1,10 @@
+{
+  "status": "passed",
+  "schema": "schema/reports.schema.json",
+  "draft": "2020-12",
+  "reports": 9,
+  "additional_reports": 4,
+  "errors": 0,
+  "Nordic_source_currency_conflict_retained": true,
+  "Nordic_resolved_date_and_FX_helpers_retained": true
+}

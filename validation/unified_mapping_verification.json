@@ -1,0 +1,111 @@
+{
+  "status": "passed",
+  "method": "Independent physical metric ranges and source cell inventories checked against normalized report values; source data rows are not read. Schema IDs, unique row/column IDs and distinct vintage columns checked in every parent/child report.",
+  "files": [
+    {
+      "file": "GERMANY.xlsx",
+      "status": "passed",
+      "source_cells_retained": 350,
+      "audited_numeric_or_error_cells_mapped": 187,
+      "uniform_reports": 1,
+      "unique_row_column_ids": true,
+      "failures": [],
+      "amount_bands": 6,
+      "amount_total": 226759.70000000088
+    },
+    {
+      "file": "BELGIUM(2).xlsx",
+      "status": "passed",
+      "source_cells_retained": 343,
+      "audited_numeric_or_error_cells_mapped": 182,
+      "uniform_reports": 1,
+      "unique_row_column_ids": true,
+      "failures": []
+    },
+    {
+      "file": "AUSTRIA(1).xlsx",
+      "status": "passed",
+      "source_cells_retained": 347,
+      "audited_numeric_or_error_cells_mapped": 181,
+      "uniform_reports": 1,
+      "unique_row_column_ids": true,
+      "failures": []
+    },
+    {
+      "file": "FRANCE.xlsx",
+      "status": "passed",
+      "source_cells_retained": 348,
+      "audited_numeric_or_error_cells_mapped": 185,
+      "uniform_reports": 1,
+      "unique_row_column_ids": true,
+      "failures": []
+    },
+    {
+      "file": "ITALY.xlsx",
+      "status": "passed",
+      "source_cells_retained": 477,
+      "audited_numeric_or_error_cells_mapped": 158,
+      "uniform_reports": 1,
+      "unique_row_column_ids": true,
+      "failures": []
+    },
+    {
+      "file": "SPAIN.xlsx",
+      "status": "passed",
+      "source_cells_retained": 349,
+      "audited_numeric_or_error_cells_mapped": 185,
+      "uniform_reports": 1,
+      "unique_row_column_ids": true,
+      "failures": []
+    },
+    {
+      "file": "NORDICS(1).xlsx",
+      "status": "passed",
+      "source_cells_retained": 2250,
+      "audited_numeric_or_error_cells_mapped": 1355,
+      "uniform_reports": 4,
+      "unique_row_column_ids": true,
+      "failures": [],
+      "child_currencies": {
+        "Denmark": "DKK",
+        "Norway": "NOK",
+        "Sweden": "SEK"
+      },
+      "child_eur_sections": {
+        "Denmark": 1,
+        "Norway": 1,
+        "Sweden": 1
+      }
+    },
+    {
+      "file": "RCS(2).xlsx",
+      "status": "passed",
+      "source_cells_retained": 336,
+      "audited_numeric_or_error_cells_mapped": 171,
+      "uniform_reports": 1,
+      "unique_row_column_ids": true,
+      "failures": [],
+      "currency": "ZAR",
+      "currency_label_warning": true
+    },
+    {
+      "file": "ROMANIA(1).xlsx",
+      "status": "passed",
+      "source_cells_retained": 136,
+      "audited_numeric_or_error_cells_mapped": 48,
+      "uniform_reports": 2,
+      "unique_row_column_ids": true,
+      "failures": [],
+      "current_date": "2026-06-30T00:00:00",
+      "prior_date": "2025-12-31T00:00:00",
+      "missing_canonical_sections": [
+        "KPI_1.stock_amount",
+        "KPI_1.stock_contract_count",
+        "KPI_2.efficiency_by_vintage",
+        "KPI_2.efficiency_by_month"
+      ]
+    }
+  ],
+  "source_cells_retained": 4936,
+  "audited_numeric_or_error_cells_mapped": 2652
+}

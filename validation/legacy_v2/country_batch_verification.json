@@ -1,0 +1,308 @@
+{
+  "status": "passed",
+  "description": "Actual v2 CLI executions on eight-record synthetic Base-only country workbooks; no original workbook rows used.",
+  "template_id": "positive-balance-reference-v2",
+  "reference_sha256": "257726ca8c088cc168d9552dee84f84b2a49a0da06580deae479fca4a1e30fc1",
+  "fixtures_are_synthetic": true,
+  "fixture_rows": [
+    {
+      "amount": 100,
+      "positive_date": "2024-06-01",
+      "decision_status": "Refund_C"
+    },
+    {
+      "amount": 200,
+      "positive_date": "2025-06-01",
+      "decision_status": ""
+    },
+    {
+      "amount": 50,
+      "positive_date": "2026-01-01",
+      "decision_status": "Refund_C"
+    },
+    {
+      "amount": 20,
+      "positive_date": "2026-02-01",
+      "decision_status": "Refund_A"
+    },
+    {
+      "amount": 30,
+      "positive_date": "2026-03-01",
+      "decision_status": "No Refund"
+    },
+    {
+      "amount": 40,
+      "positive_date": "2026-04-01",
+      "decision_status": ""
+    },
+    {
+      "amount": 50,
+      "positive_date": "2026-05-01",
+      "decision_status": "Refund_C"
+    },
+    {
+      "amount": 60,
+      "positive_date": "2026-06-01",
+      "decision_status": ""
+    }
+  ],
+  "fixture_sheet_names": {
+    "FRANCE.xlsx": [
+      "Base"
+    ],
+    "GERMANY.xlsx": [
+      "Base"
+    ],
+    "UNITED_KINGDOM.xlsx": [
+      "Base"
+    ]
+  },
+  "expected_hand_calculated_controls": {
+    "records": 8,
+    "stock_amount": 550,
+    "stock_count": 8,
+    "kpi2_remaining_amount": 300,
+    "kpi3_amount_band_count": 4,
+    "kpi3_amount_band_amount": 320,
+    "kpi3_date_count": 4,
+    "kpi3_date_amount": 320
+  },
+  "batch_execution": {
+    "command_with_scratch_root_omitted": [
+      "python",
+      "-m",
+      "positive_balance_kpi",
+      "countries",
+      "--output-dir",
+      "country_reports",
+      "--country-from-filename",
+      "--reporting-date",
+      "2026-06-30",
+      "--stock-year",
+      "2026",
+      "--currency",
+      "EUR",
+      "--amount-unit",
+      "units"
+    ],
+    "exit_code": 0,
+    "summary": {
+      "total": 3,
+      "ok": 0,
+      "partial": 3,
+      "errors": 0
+    }
+  },
+  "files": [
+    {
+      "filename": "FRANCE.xlsx",
+      "country": "FRANCE",
+      "country_source": "filename",
+      "controls": {
+        "records": 8,
+        "stock_amount": 550,
+        "stock_count": 8,
+        "kpi2_remaining_amount": 300,
+        "kpi3_amount_band_count": 4,
+        "kpi3_amount_band_amount": 320,
+        "kpi3_date_count": 4,
+        "kpi3_date_amount": 320
+      },
+      "completeness": "partial",
+      "missing_manual_inputs": [
+        "KPI_2!C20",
+        "KPI_2!D20",
+        "KPI_2!E20",
+        "KPI_2!G34"
+      ],
+      "unavailable_output_cells": 15,
+      "other_sheets_read": false
+    },
+    {
+      "filename": "GERMANY.xlsx",
+      "country": "GERMANY",
+      "country_source": "filename",
+      "controls": {
+        "records": 8,
+        "stock_amount": 550,
+        "stock_count": 8,
+        "kpi2_remaining_amount": 300,
+        "kpi3_amount_band_count": 4,
+        "kpi3_amount_band_amount": 320,
+        "kpi3_date_count": 4,
+        "kpi3_date_amount": 320
+      },
+      "completeness": "partial",
+      "missing_manual_inputs": [
+        "KPI_2!C20",
+        "KPI_2!D20",
+        "KPI_2!E20",
+        "KPI_2!G34"
+      ],
+      "unavailable_output_cells": 15,
+      "other_sheets_read": false
+    },
+    {
+      "filename": "UNITED_KINGDOM.xlsx",
+      "country": "UNITED_KINGDOM",
+      "country_source": "filename",
+      "controls": {
+        "records": 8,
+        "stock_amount": 550,
+        "stock_count": 8,
+        "kpi2_remaining_amount": 300,
+        "kpi3_amount_band_count": 4,
+        "kpi3_amount_band_amount": 320,
+        "kpi3_date_count": 4,
+        "kpi3_date_amount": 320
+      },
+      "completeness": "partial",
+      "missing_manual_inputs": [
+        "KPI_2!C20",
+        "KPI_2!D20",
+        "KPI_2!E20",
+        "KPI_2!G34"
+      ],
+      "unavailable_output_cells": 15,
+      "other_sheets_read": false
+    }
+  ],
+  "non_eur_thousands_case": {
+    "command_with_scratch_root_omitted": [
+      "python",
+      "-m",
+      "positive_balance_kpi",
+      "countries/UNITED_KINGDOM.xlsx",
+      "--output",
+      "gbp_thousands.json",
+      "--country-from-filename",
+      "--reporting-date",
+      "2026-06-30",
+      "--stock-year",
+      "2026",
+      "--currency",
+      "GBP",
+      "--amount-unit",
+      "thousands"
+    ],
+    "exit_code": 0,
+    "country": "UNITED_KINGDOM",
+    "unit": {
+      "kind": "amount",
+      "currency": "GBP",
+      "scale": 1000
+    },
+    "controls": {
+      "records": 8,
+      "stock_amount": 550,
+      "stock_count": 8,
+      "kpi2_remaining_amount": 300,
+      "kpi3_amount_band_count": 4,
+      "kpi3_amount_band_amount": 320,
+      "kpi3_date_count": 4,
+      "kpi3_date_amount": 320
+    },
+    "raw_metric_values_unchanged": true
+  },
+  "manual_dependency_resolution": {
+    "without_manual_inputs": {
+      "command_with_scratch_root_omitted": [
+        "python",
+        "-m",
+        "positive_balance_kpi",
+        "countries/FRANCE.xlsx",
+        "--output",
+        "strict_missing_report.json",
+        "--country-from-filename",
+        "--reporting-date",
+        "2026-06-30",
+        "--stock-year",
+        "2026",
+        "--currency",
+        "EUR",
+        "--amount-unit",
+        "units",
+        "--require-complete"
+      ],
+      "exit_code": 3,
+      "unavailable_cells": 15,
+      "report_saved": true
+    },
+    "g34_explicit_zero": {
+      "command_with_scratch_root_omitted": [
+        "python",
+        "-m",
+        "positive_balance_kpi",
+        "countries/FRANCE.xlsx",
+        "--output",
+        "manual_g34_report.json",
+        "--country-from-filename",
+        "--reporting-date",
+        "2026-06-30",
+        "--stock-year",
+        "2026",
+        "--currency",
+        "EUR",
+        "--amount-unit",
+        "units",
+        "--manual-inputs",
+        "manual_g34.json",
+        "--require-complete"
+      ],
+      "exit_code": 3,
+      "unavailable_cells": 6,
+      "manual_inputs": {
+        "KPI_2!G34": 0
+      }
+    },
+    "all_four_explicit_zeros": {
+      "command_with_scratch_root_omitted": [
+        "python",
+        "-m",
+        "positive_balance_kpi",
+        "countries/FRANCE.xlsx",
+        "--output",
+        "manual_all_four_report.json",
+        "--country-from-filename",
+        "--reporting-date",
+        "2026-06-30",
+        "--stock-year",
+        "2026",
+        "--currency",
+        "EUR",
+        "--amount-unit",
+        "units",
+        "--manual-inputs",
+        "manual_all.json",
+        "--require-complete"
+      ],
+      "exit_code": 0,
+      "unavailable_cells": 0,
+      "report_status": "complete",
+      "manual_inputs": {
+        "KPI_2!C20": 0,
+        "KPI_2!D20": 0,
+        "KPI_2!E20": 0,
+        "KPI_2!G34": 0
+      }
+    },
+    "explanation": "All period denominators in this fixture are nonzero. The default 15 unavailable cells are exactly six historical input/ratio cells and nine manual-refund input/dependent cells. Explicit zeros are test inputs, not inferred production values."
+  },
+  "checks": {
+    "all_fixtures_have_only_Base": true,
+    "all_countries_processed": true,
+    "country_labels_are_exact_filename_stems": true,
+    "country_provenance_is_filename": true,
+    "manual_controls_match_for_every_country": true,
+    "every_metric_identical_across_countries": true,
+    "other_sheets_never_read": true,
+    "default_unavailable_count_15": true,
+    "gbp_thousands_metadata_correct": true,
+    "gbp_thousands_does_not_convert_raw_values": true,
+    "gbp_original_label_warning_present": true,
+    "only_g34_resolves_nine_cells": true,
+    "all_four_inputs_resolve_all_cells": true,
+    "require_complete_returns_three_with_partial_results": true,
+    "require_complete_succeeds_when_complete": true
+  }
+}

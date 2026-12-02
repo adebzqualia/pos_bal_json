@@ -1,0 +1,19 @@
+{
+  "status": "passed",
+  "version": "2.0.0",
+  "wheel": "positive_balance_kpi-2.0.0-py3-none-any.whl",
+  "wheel_sha256": "7446e00cf6ee8a9b22aaa9529ec947ee9bc56a8ceec88fe8b39ef20cdee0be81",
+  "generic_module_loaded_from_wheel_outside_source_directory": true,
+  "rule_configuration_included": true,
+  "template_id": "positive-balance-reference-v2",
+  "reference_sha256": "257726ca8c088cc168d9552dee84f84b2a49a0da06580deae479fca4a1e30fc1",
+  "country_specific_package_absent": true,
+  "only_generic_console_entry_point": true,
+  "wheel_output_identical_to_source_and_sample_output": true,
+  "input_sheets": [
+    "Base"
+  ],
+  "source_records": 18483,
+  "kpi3_count": 239,
+  "kpi3_amount": 114231.19
+}

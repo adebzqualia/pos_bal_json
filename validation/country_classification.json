@@ -1,0 +1,375 @@
+{
+  "schema_version": "3.0",
+  "scope": "Nine supplied workbooks. Counts concern retained source cells/formulas, not invented output placeholders or unique business measures.",
+  "files": [
+    {
+      "filename": "AUSTRIA(1).xlsx",
+      "sha256": "a0ed5a6f53c5a306bcef61b2822c81b36884320017fbdd6063bce8001e5db379",
+      "entity": "Austria",
+      "recommended_folder": "base",
+      "mode": "hybrid",
+      "base_present": true,
+      "classification_verified": true,
+      "basis": "Actual KPI formula dependencies, including transitive cell/defined-name dependencies; sheet presence alone is insufficient.",
+      "per_sheet": {
+        "KPI_1": {
+          "depends_on_base": true,
+          "formula_cells": 37,
+          "transitive_base_dependent_formula_cells": 32
+        },
+        "KPI_2": {
+          "depends_on_base": true,
+          "formula_cells": 127,
+          "transitive_base_dependent_formula_cells": 115
+        },
+        "KPI_3": {
+          "depends_on_base": false,
+          "formula_cells": 3,
+          "transitive_base_dependent_formula_cells": 0
+        }
+      },
+      "unresolved_dependencies": [],
+      "coverage": {
+        "reporting_sheets": 3,
+        "nonempty_reporting_cells": 305,
+        "reporting_formula_cells": 167,
+        "all_non_Base_cells": 347,
+        "all_non_Base_formulas": 195
+      }
+    },
+    {
+      "filename": "BELGIUM(2).xlsx",
+      "sha256": "3d911daeaafbce66f924e404ad21ac90d56d087d0bec76bb919f27c1fca7f276",
+      "entity": "Belgium",
+      "recommended_folder": "base",
+      "mode": "base",
+      "base_present": true,
+      "classification_verified": true,
+      "basis": "Actual KPI formula dependencies, including transitive cell/defined-name dependencies; sheet presence alone is insufficient.",
+      "per_sheet": {
+        "KPI_1": {
+          "depends_on_base": true,
+          "formula_cells": 37,
+          "transitive_base_dependent_formula_cells": 32
+        },
+        "KPI_2": {
+          "depends_on_base": true,
+          "formula_cells": 127,
+          "transitive_base_dependent_formula_cells": 115
+        },
+        "KPI_3": {
+          "depends_on_base": true,
+          "formula_cells": 37,
+          "transitive_base_dependent_formula_cells": 34
+        }
+      },
+      "unresolved_dependencies": [],
+      "coverage": {
+        "reporting_sheets": 3,
+        "nonempty_reporting_cells": 301,
+        "reporting_formula_cells": 201,
+        "all_non_Base_cells": 343,
+        "all_non_Base_formulas": 229
+      }
+    },
+    {
+      "filename": "FRANCE.xlsx",
+      "sha256": "39a6cc21f45cb87e9bf3c63f07334020a9c4efefb3d2e0db1314d52d52b48d78",
+      "entity": "France",
+      "recommended_folder": "base",
+      "mode": "base",
+      "base_present": true,
+      "classification_verified": true,
+      "basis": "Actual KPI formula dependencies, including transitive cell/defined-name dependencies; sheet presence alone is insufficient.",
+      "per_sheet": {
+        "KPI_1": {
+          "depends_on_base": true,
+          "formula_cells": 37,
+          "transitive_base_dependent_formula_cells": 32
+        },
+        "KPI_2": {
+          "depends_on_base": true,
+          "formula_cells": 127,
+          "transitive_base_dependent_formula_cells": 115
+        },
+        "KPI_3": {
+          "depends_on_base": true,
+          "formula_cells": 37,
+          "transitive_base_dependent_formula_cells": 34
+        }
+      },
+      "unresolved_dependencies": [],
+      "coverage": {
+        "reporting_sheets": 3,
+        "nonempty_reporting_cells": 306,
+        "reporting_formula_cells": 201,
+        "all_non_Base_cells": 348,
+        "all_non_Base_formulas": 229
+      }
+    },
+    {
+      "filename": "GERMANY.xlsx",
+      "sha256": "486be1db299256318a60dcd742eeabb2c12b402a13b93446e48815a20ed37c4b",
+      "entity": "Germany",
+      "recommended_folder": "base",
+      "mode": "base",
+      "base_present": true,
+      "classification_verified": true,
+      "basis": "Actual KPI formula dependencies, including transitive cell/defined-name dependencies; sheet presence alone is insufficient.",
+      "per_sheet": {
+        "KPI_1": {
+          "depends_on_base": true,
+          "formula_cells": 37,
+          "transitive_base_dependent_formula_cells": 32
+        },
+        "KPI_2": {
+          "depends_on_base": true,
+          "formula_cells": 128,
+          "transitive_base_dependent_formula_cells": 116
+        },
+        "KPI_3": {
+          "depends_on_base": true,
+          "formula_cells": 39,
+          "transitive_base_dependent_formula_cells": 36
+        }
+      },
+      "unresolved_dependencies": [],
+      "coverage": {
+        "reporting_sheets": 3,
+        "nonempty_reporting_cells": 308,
+        "reporting_formula_cells": 204,
+        "all_non_Base_cells": 350,
+        "all_non_Base_formulas": 232
+      }
+    },
+    {
+      "filename": "ITALY.xlsx",
+      "sha256": "8d18cda188b08c83066dbb1d39bda82bdfa22634feef75c9cdd40ad905c66143",
+      "entity": "ITALY",
+      "recommended_folder": "non_base",
+      "mode": "non_base",
+      "base_present": false,
+      "classification_verified": true,
+      "basis": "Actual KPI formula dependencies, including transitive cell/defined-name dependencies; sheet presence alone is insufficient.",
+      "per_sheet": {
+        "KPI_1": {
+          "depends_on_base": false,
+          "formula_cells": 9,
+          "transitive_base_dependent_formula_cells": 0
+        },
+        "KPI_2": {
+          "depends_on_base": false,
+          "formula_cells": 177,
+          "transitive_base_dependent_formula_cells": 0
+        },
+        "KPI_3": {
+          "depends_on_base": false,
+          "formula_cells": 11,
+          "transitive_base_dependent_formula_cells": 0
+        }
+      },
+      "unresolved_dependencies": [],
+      "coverage": {
+        "reporting_sheets": 3,
+        "nonempty_reporting_cells": 477,
+        "reporting_formula_cells": 197,
+        "all_non_Base_cells": 477,
+        "all_non_Base_formulas": 197
+      }
+    },
+    {
+      "filename": "NORDICS(1).xlsx",
+      "sha256": "a1421e96e92ca2638e88c5beb74d6d01d084c796743287276f785c1e92d29636",
+      "entity": "Nordics",
+      "recommended_folder": "base",
+      "mode": "base",
+      "base_present": true,
+      "classification_verified": true,
+      "basis": "Actual KPI formula dependencies, including transitive cell/defined-name dependencies; sheet presence alone is insufficient.",
+      "per_sheet": {
+        "KPI_1": {
+          "depends_on_base": true,
+          "formula_cells": 64,
+          "transitive_base_dependent_formula_cells": 58
+        },
+        "KPI_2": {
+          "depends_on_base": true,
+          "formula_cells": 233,
+          "transitive_base_dependent_formula_cells": 220
+        },
+        "KPI_3": {
+          "depends_on_base": true,
+          "formula_cells": 36,
+          "transitive_base_dependent_formula_cells": 34
+        },
+        "DEN_KPI_1": {
+          "depends_on_base": true,
+          "formula_cells": 95,
+          "transitive_base_dependent_formula_cells": 87
+        },
+        "DEN_KPI_2": {
+          "depends_on_base": true,
+          "formula_cells": 234,
+          "transitive_base_dependent_formula_cells": 221
+        },
+        "DEN_KPI_3": {
+          "depends_on_base": true,
+          "formula_cells": 41,
+          "transitive_base_dependent_formula_cells": 34
+        },
+        "SWE_KPI_1": {
+          "depends_on_base": true,
+          "formula_cells": 95,
+          "transitive_base_dependent_formula_cells": 87
+        },
+        "SWE_KPI_2": {
+          "depends_on_base": true,
+          "formula_cells": 234,
+          "transitive_base_dependent_formula_cells": 221
+        },
+        "SWE_KPI_3": {
+          "depends_on_base": true,
+          "formula_cells": 41,
+          "transitive_base_dependent_formula_cells": 34
+        },
+        "NOR_KPI_1": {
+          "depends_on_base": true,
+          "formula_cells": 95,
+          "transitive_base_dependent_formula_cells": 87
+        },
+        "NOR_KPI_2": {
+          "depends_on_base": true,
+          "formula_cells": 234,
+          "transitive_base_dependent_formula_cells": 221
+        },
+        "NOR_KPI_3": {
+          "depends_on_base": true,
+          "formula_cells": 41,
+          "transitive_base_dependent_formula_cells": 34
+        }
+      },
+      "unresolved_dependencies": [],
+      "coverage": {
+        "reporting_sheets": 12,
+        "nonempty_reporting_cells": 1959,
+        "reporting_formula_cells": 1443,
+        "all_non_Base_cells": 2250,
+        "all_non_Base_formulas": 1500
+      }
+    },
+    {
+      "filename": "RCS(2).xlsx",
+      "sha256": "fec1369efb1dca9d0b5c493fba2f142a805635077ff0c601f598c6bbce882d8a",
+      "entity": "South Africa",
+      "recommended_folder": "non_base",
+      "mode": "non_base",
+      "base_present": false,
+      "classification_verified": true,
+      "basis": "Actual KPI formula dependencies, including transitive cell/defined-name dependencies; sheet presence alone is insufficient.",
+      "per_sheet": {
+        "KPI_1": {
+          "depends_on_base": false,
+          "formula_cells": 5,
+          "transitive_base_dependent_formula_cells": 0
+        },
+        "KPI_2": {
+          "depends_on_base": false,
+          "formula_cells": 12,
+          "transitive_base_dependent_formula_cells": 0
+        },
+        "KPI_3": {
+          "depends_on_base": false,
+          "formula_cells": 7,
+          "transitive_base_dependent_formula_cells": 0
+        }
+      },
+      "unresolved_dependencies": [],
+      "coverage": {
+        "reporting_sheets": 3,
+        "nonempty_reporting_cells": 294,
+        "reporting_formula_cells": 24,
+        "all_non_Base_cells": 336,
+        "all_non_Base_formulas": 52
+      }
+    },
+    {
+      "filename": "ROMANIA(1).xlsx",
+      "sha256": "d0ee09023f00179826c954011872b74f9149a2a7ec4f72bdc141742721dbbd66",
+      "entity": "ROMANIA",
+      "recommended_folder": "non_base",
+      "mode": "alternate",
+      "base_present": false,
+      "classification_verified": true,
+      "basis": "No Base or KPI_X sheets; Quantitative follow up is the reported alternative template. Standard KPI_1/KPI_2 are absent.",
+      "per_sheet": {},
+      "unresolved_dependencies": [],
+      "coverage": {
+        "reporting_sheets": 1,
+        "nonempty_reporting_cells": 105,
+        "reporting_formula_cells": 16,
+        "all_non_Base_cells": 136,
+        "all_non_Base_formulas": 16
+      }
+    },
+    {
+      "filename": "SPAIN.xlsx",
+      "sha256": "6ddce960489315900cb51c12f50322532d5529288da7aaba0b77f13017d5ad98",
+      "entity": "SPAIN",
+      "recommended_folder": "base",
+      "mode": "base",
+      "base_present": true,
+      "classification_verified": true,
+      "basis": "Actual KPI formula dependencies, including transitive cell/defined-name dependencies; sheet presence alone is insufficient.",
+      "per_sheet": {
+        "KPI_1": {
+          "depends_on_base": true,
+          "formula_cells": 37,
+          "transitive_base_dependent_formula_cells": 32
+        },
+        "KPI_2": {
+          "depends_on_base": true,
+          "formula_cells": 128,
+          "transitive_base_dependent_formula_cells": 115
+        },
+        "KPI_3": {
+          "depends_on_base": true,
+          "formula_cells": 37,
+          "transitive_base_dependent_formula_cells": 34
+        }
+      },
+      "unresolved_dependencies": [],
+      "coverage": {
+        "reporting_sheets": 3,
+        "nonempty_reporting_cells": 307,
+        "reporting_formula_cells": 202,
+        "all_non_Base_cells": 349,
+        "all_non_Base_formulas": 230
+      }
+    }
+  ],
+  "not_provided": [
+    {
+      "country": "Portugal",
+      "recommended_folder": "base",
+      "classification_verified": false,
+      "basis": "User explicitly confirmed Base-driven; workbook not provided.",
+      "profile": "auto",
+      "runtime_requirement": "Full workbook with supported standard KPI formulas. No country-specific validation is claimed."
+    },
+    {
+      "country": "UK",
+      "recommended_folder": "base",
+      "classification_verified": false,
+      "basis": "User explicitly confirmed Base-driven; workbook not provided.",
+      "profile": "auto",
+      "runtime_requirement": "Full workbook with supported standard KPI formulas. No country-specific validation is claimed."
+    }
+  ],
+  "totals": {
+    "reporting_sheets": 34,
+    "nonempty_reporting_cells": 4362,
+    "reporting_formula_cells": 2655,
+    "all_non_Base_cells": 4936,
+    "all_non_Base_formulas": 2880
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "status": "passed",
+  "scope": "Synthetic Base-only XLSX with 100,000 records, three countries, and alternating blank/CSR statuses; all 12 Nordics KPI sheets calculated.",
+  "synthetic_rows": 100000,
+  "runtime_seconds": 4.815,
+  "peak_process_rss_mib": 50.09,
+  "python": "3.12.14",
+  "platform": "Linux",
+  "xlsx_bytes": 1738341,
+  "checks": {
+    "all_rows_read": true,
+    "all_valid_dates_counted": true,
+    "unbounded_year_amount_includes_all": true,
+    "bounded_total_preserved": true,
+    "fixed_range_exclusion_count": true,
+    "blank_only_kpi3_count": true,
+    "blank_only_kpi3_amount": true,
+    "all_12_kpi_sheets": true,
+    "reads_only_Base": true
+  },
+  "values": {
+    "KPI_1!B14": 16634,
+    "KPI_1!B13": 100000,
+    "KPI_1!B23": 100000,
+    "KPI_3!C11": 50000,
+    "KPI_3!D11": 50000
+  },
+  "caveat": "One numeric Excel date and two amount values; peak RSS includes imports/fixture creation. Distinct dates/amounts and shared strings can increase memory. Bounded source ranges deliberately exclude appended rows from affected cells."
+}

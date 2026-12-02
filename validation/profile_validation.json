@@ -1,0 +1,539 @@
+{
+  "belgium": {
+    "file": "BELGIUM(2).xlsx",
+    "counts": {
+      "match": 338,
+      "expected_error": 2,
+      "expected_unavailable": 6,
+      "difference": 0
+    },
+    "differences": [],
+    "statistics": {
+      "records": 12774,
+      "valid_positive_dates": 12774,
+      "blank_positive_dates": 0,
+      "error_positive_dates": 0,
+      "blank_amounts": 0,
+      "negative_amounts": 4,
+      "zero_amounts": 0,
+      "amount_sum": 5388037.47,
+      "non_midnight_dates": 0,
+      "unknown_status_records": 0,
+      "status_counts": {
+        "refund_c": 12537,
+        "": 237
+      },
+      "unknown_status_examples": [],
+      "first_positive_date": "2025-01-01T00:00:00",
+      "last_positive_date": "2026-06-01T00:00:00"
+    },
+    "reader": {
+      "file": "BELGIUM(2).xlsx",
+      "sheets_read": [
+        "Base"
+      ],
+      "header_row": 4,
+      "columns": {
+        "contract_number": {
+          "index": 1,
+          "letter": "A",
+          "header": "Contract number"
+        },
+        "amount": {
+          "index": 2,
+          "letter": "B",
+          "header": "Amount"
+        },
+        "positive_date": {
+          "index": 3,
+          "letter": "C",
+          "header": "Date of positive balance"
+        },
+        "decision_date": {
+          "index": 4,
+          "letter": "D",
+          "header": "Date of decision"
+        },
+        "decision_status": {
+          "index": 5,
+          "letter": "E",
+          "header": "Decision Status"
+        }
+      },
+      "rows_seen": 131202,
+      "data_rows": 12774,
+      "blank_rows": 118428,
+      "invalid_rows": 0,
+      "header_rows_scanned": 4,
+      "positive_date_errors": 0,
+      "blank_positive_dates": 0,
+      "blank_amounts": 0,
+      "ignored_workbook_metadata_warnings": [
+        {
+          "code": "UNUSED_PRINT_AREA_IGNORED",
+          "message": "Print area cannot be set to Defined name: KPI_2!$A:$H."
+        }
+      ],
+      "strict": true,
+      "text_date_policy": "preserve_excel_type",
+      "text_positive_dates": 0,
+      "optional_only_rows": 0,
+      "excel_epoch": "1899-12-30",
+      "date_system": "1900"
+    },
+    "supplied_manual_cells": [
+      "KPI_2!G34"
+    ],
+    "default_manual_cells": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20",
+      "KPI_2!G34"
+    ]
+  },
+  "france": {
+    "file": "FRANCE.xlsx",
+    "counts": {
+      "match": 342,
+      "expected_error": 6,
+      "expected_unavailable": 0,
+      "difference": 0
+    },
+    "differences": [],
+    "statistics": {
+      "records": 8226,
+      "valid_positive_dates": 8226,
+      "blank_positive_dates": 0,
+      "error_positive_dates": 0,
+      "blank_amounts": 0,
+      "negative_amounts": 0,
+      "zero_amounts": 0,
+      "amount_sum": 1932739.7,
+      "non_midnight_dates": 0,
+      "unknown_status_records": 0,
+      "status_counts": {
+        "": 7998,
+        "refund_c": 228
+      },
+      "unknown_status_examples": [],
+      "first_positive_date": "2026-01-02T00:00:00",
+      "last_positive_date": "2026-07-06T00:00:00"
+    },
+    "reader": {
+      "file": "FRANCE.xlsx",
+      "sheets_read": [
+        "Base"
+      ],
+      "header_row": 4,
+      "columns": {
+        "contract_number": {
+          "index": 1,
+          "letter": "A",
+          "header": "Contract number"
+        },
+        "amount": {
+          "index": 2,
+          "letter": "B",
+          "header": "Amount"
+        },
+        "positive_date": {
+          "index": 3,
+          "letter": "C",
+          "header": "Date of positive balance"
+        },
+        "decision_date": {
+          "index": 4,
+          "letter": "D",
+          "header": "Date of decision"
+        },
+        "decision_status": {
+          "index": 5,
+          "letter": "E",
+          "header": "Decision Status"
+        }
+      },
+      "rows_seen": 8226,
+      "data_rows": 8226,
+      "blank_rows": 0,
+      "invalid_rows": 0,
+      "header_rows_scanned": 4,
+      "positive_date_errors": 0,
+      "blank_positive_dates": 0,
+      "blank_amounts": 0,
+      "ignored_workbook_metadata_warnings": [
+        {
+          "code": "UNUSED_PRINT_AREA_IGNORED",
+          "message": "Print area cannot be set to Defined name: KPI_2!$A:$H."
+        }
+      ],
+      "strict": true,
+      "text_date_policy": "preserve_excel_type",
+      "text_positive_dates": 0,
+      "optional_only_rows": 0,
+      "excel_epoch": "1899-12-30",
+      "date_system": "1900"
+    },
+    "supplied_manual_cells": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20",
+      "KPI_2!G34"
+    ],
+    "default_manual_cells": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20",
+      "KPI_2!G34"
+    ]
+  },
+  "spain": {
+    "file": "SPAIN.xlsx",
+    "counts": {
+      "match": 346,
+      "expected_error": 3,
+      "expected_unavailable": 0,
+      "difference": 0
+    },
+    "differences": [],
+    "statistics": {
+      "records": 192,
+      "valid_positive_dates": 192,
+      "blank_positive_dates": 0,
+      "error_positive_dates": 0,
+      "blank_amounts": 0,
+      "negative_amounts": 0,
+      "zero_amounts": 0,
+      "amount_sum": 37442.67,
+      "non_midnight_dates": 0,
+      "unknown_status_records": 0,
+      "status_counts": {
+        "": 192
+      },
+      "unknown_status_examples": [],
+      "first_positive_date": "2025-01-07T00:00:00",
+      "last_positive_date": "2026-06-29T00:00:00"
+    },
+    "reader": {
+      "file": "SPAIN.xlsx",
+      "sheets_read": [
+        "Base"
+      ],
+      "header_row": 4,
+      "columns": {
+        "contract_number": {
+          "index": 1,
+          "letter": "A",
+          "header": "Contract number"
+        },
+        "amount": {
+          "index": 2,
+          "letter": "B",
+          "header": "Amount"
+        },
+        "positive_date": {
+          "index": 3,
+          "letter": "C",
+          "header": "Date of positive balance"
+        },
+        "decision_date": {
+          "index": 4,
+          "letter": "D",
+          "header": "Date of decision"
+        },
+        "decision_status": {
+          "index": 5,
+          "letter": "E",
+          "header": "Decision Status"
+        }
+      },
+      "rows_seen": 195,
+      "data_rows": 192,
+      "blank_rows": 3,
+      "invalid_rows": 0,
+      "header_rows_scanned": 4,
+      "positive_date_errors": 0,
+      "blank_positive_dates": 0,
+      "blank_amounts": 0,
+      "ignored_workbook_metadata_warnings": [
+        {
+          "code": "UNUSED_PRINT_AREA_IGNORED",
+          "message": "Print area cannot be set to Defined name: KPI_2!$A:$H."
+        }
+      ],
+      "strict": true,
+      "text_date_policy": "preserve_excel_type",
+      "text_positive_dates": 0,
+      "optional_only_rows": 0,
+      "excel_epoch": "1899-12-30",
+      "date_system": "1900"
+    },
+    "supplied_manual_cells": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20",
+      "KPI_2!G34"
+    ],
+    "default_manual_cells": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20",
+      "KPI_2!G34"
+    ]
+  },
+  "germany": {
+    "file": "GERMANY.xlsx",
+    "counts": {
+      "match": 350,
+      "expected_error": 0,
+      "expected_unavailable": 0,
+      "difference": 0
+    },
+    "differences": [],
+    "statistics": {
+      "records": 15390,
+      "valid_positive_dates": 14899,
+      "blank_positive_dates": 0,
+      "error_positive_dates": 0,
+      "blank_amounts": 0,
+      "negative_amounts": 0,
+      "zero_amounts": 0,
+      "amount_sum": 1556105.5,
+      "non_midnight_dates": 0,
+      "unknown_status_records": 0,
+      "status_counts": {
+        "": 8913,
+        "refund_c": 4673,
+        "no refund": 1802,
+        "refund_a": 2
+      },
+      "unknown_status_examples": [],
+      "first_positive_date": "2005-10-04T00:00:00",
+      "last_positive_date": "2026-06-23T00:00:00",
+      "text_positive_dates": 491
+    },
+    "reader": {
+      "file": "GERMANY.xlsx",
+      "sheets_read": [
+        "Base"
+      ],
+      "header_row": 4,
+      "columns": {
+        "contract_number": {
+          "index": 1,
+          "letter": "A",
+          "header": "Contract number"
+        },
+        "amount": {
+          "index": 2,
+          "letter": "B",
+          "header": "Amount"
+        },
+        "positive_date": {
+          "index": 3,
+          "letter": "C",
+          "header": "Date of positive balance"
+        },
+        "decision_date": {
+          "index": 4,
+          "letter": "D",
+          "header": "Date of decision"
+        },
+        "decision_status": {
+          "index": 5,
+          "letter": "E",
+          "header": "Decision Status"
+        }
+      },
+      "rows_seen": 26526,
+      "data_rows": 15390,
+      "blank_rows": 0,
+      "invalid_rows": 0,
+      "header_rows_scanned": 4,
+      "positive_date_errors": 0,
+      "blank_positive_dates": 0,
+      "blank_amounts": 0,
+      "ignored_workbook_metadata_warnings": [
+        {
+          "code": "UNUSED_PRINT_AREA_IGNORED",
+          "message": "Print area cannot be set to Defined name: KPI_2!$A:$H."
+        }
+      ],
+      "strict": true,
+      "text_date_policy": "preserve_excel_type",
+      "text_positive_dates": 491,
+      "optional_only_rows": 11136,
+      "excel_epoch": "1899-12-30",
+      "date_system": "1900"
+    },
+    "supplied_manual_cells": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20"
+    ],
+    "default_manual_cells": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20"
+    ]
+  },
+  "austria": {
+    "file": "AUSTRIA(1).xlsx",
+    "counts": {
+      "match": 343,
+      "expected_error": 0,
+      "expected_unavailable": 4,
+      "difference": 0
+    },
+    "differences": [],
+    "statistics": {
+      "records": 6041,
+      "valid_positive_dates": 6041,
+      "blank_positive_dates": 0,
+      "error_positive_dates": 0,
+      "blank_amounts": 0,
+      "negative_amounts": 0,
+      "zero_amounts": 0,
+      "amount_sum": 1391628.0878690477,
+      "non_midnight_dates": 0,
+      "unknown_status_records": 0,
+      "status_counts": {
+        "no refund": 140,
+        "refund_c": 5827,
+        "": 74
+      },
+      "unknown_status_examples": [],
+      "first_positive_date": "2018-11-28T00:00:00",
+      "last_positive_date": "2026-06-29T00:00:00"
+    },
+    "reader": {
+      "file": "AUSTRIA(1).xlsx",
+      "sheets_read": [
+        "Base"
+      ],
+      "header_row": 4,
+      "columns": {
+        "contract_number": {
+          "index": 1,
+          "letter": "A",
+          "header": "Contract number"
+        },
+        "amount": {
+          "index": 2,
+          "letter": "B",
+          "header": "Amount"
+        },
+        "positive_date": {
+          "index": 3,
+          "letter": "C",
+          "header": "Date of positive balance"
+        },
+        "decision_date": {
+          "index": 4,
+          "letter": "D",
+          "header": "Date of decision"
+        },
+        "decision_status": {
+          "index": 5,
+          "letter": "E",
+          "header": "Decision Status"
+        }
+      },
+      "rows_seen": 6041,
+      "data_rows": 6041,
+      "blank_rows": 0,
+      "invalid_rows": 0,
+      "header_rows_scanned": 4,
+      "positive_date_errors": 0,
+      "blank_positive_dates": 0,
+      "blank_amounts": 0,
+      "ignored_workbook_metadata_warnings": [
+        {
+          "code": "UNUSED_PRINT_AREA_IGNORED",
+          "message": "Print area cannot be set to Defined name: KPI_2!$A:$H."
+        }
+      ],
+      "strict": true,
+      "text_date_policy": "preserve_excel_type",
+      "text_positive_dates": 0,
+      "optional_only_rows": 0,
+      "excel_epoch": "1899-12-30",
+      "date_system": "1900"
+    },
+    "supplied_manual_cells": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20",
+      "KPI_2!G34",
+      "KPI_3!C10",
+      "KPI_3!C11",
+      "KPI_3!C15",
+      "KPI_3!C16",
+      "KPI_3!C17",
+      "KPI_3!C18",
+      "KPI_3!C19",
+      "KPI_3!C20",
+      "KPI_3!C21",
+      "KPI_3!C22",
+      "KPI_3!C23",
+      "KPI_3!C6",
+      "KPI_3!C7",
+      "KPI_3!C8",
+      "KPI_3!C9",
+      "KPI_3!D10",
+      "KPI_3!D11",
+      "KPI_3!D15",
+      "KPI_3!D16",
+      "KPI_3!D17",
+      "KPI_3!D18",
+      "KPI_3!D19",
+      "KPI_3!D20",
+      "KPI_3!D21",
+      "KPI_3!D22",
+      "KPI_3!D23",
+      "KPI_3!D6",
+      "KPI_3!D7",
+      "KPI_3!D8",
+      "KPI_3!D9"
+    ],
+    "default_manual_cells": [
+      "KPI_2!C20",
+      "KPI_2!D20",
+      "KPI_2!E20",
+      "KPI_2!G34",
+      "KPI_3!C10",
+      "KPI_3!C11",
+      "KPI_3!C13",
+      "KPI_3!C14",
+      "KPI_3!C15",
+      "KPI_3!C16",
+      "KPI_3!C17",
+      "KPI_3!C18",
+      "KPI_3!C19",
+      "KPI_3!C20",
+      "KPI_3!C21",
+      "KPI_3!C22",
+      "KPI_3!C23",
+      "KPI_3!C6",
+      "KPI_3!C7",
+      "KPI_3!C8",
+      "KPI_3!C9",
+      "KPI_3!D10",
+      "KPI_3!D11",
+      "KPI_3!D13",
+      "KPI_3!D14",
+      "KPI_3!D15",
+      "KPI_3!D16",
+      "KPI_3!D17",
+      "KPI_3!D18",
+      "KPI_3!D19",
+      "KPI_3!D20",
+      "KPI_3!D21",
+      "KPI_3!D22",
+      "KPI_3!D23",
+      "KPI_3!D6",
+      "KPI_3!D7",
+      "KPI_3!D8",
+      "KPI_3!D9"
+    ]
+  }
+}

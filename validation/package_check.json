@@ -1,0 +1,39 @@
+{
+  "status": "passed",
+  "version": "3.0.0",
+  "wheel_file": "positive_balance_kpi-3.0.0-py3-none-any.whl",
+  "wheel_sha256": "37ca399b17211121a7ec6ce172e960ecbb534604e6643e270a910e435a228cae",
+  "wheel_bytes": 191526,
+  "missing_resources": [],
+  "checks": {
+    "wheel_crc_passed": true,
+    "all_required_modules_and_rules_present": true,
+    "no_belgium_package_namespace": true,
+    "generic_console_entrypoint_present": true,
+    "isolated_import_from_wheel_outside_project": true,
+    "all_five_standard_profiles_load_from_wheel": true,
+    "belgium_actual_Base_only_values_match": true,
+    "nordics_actual_Base_only_values_match": true,
+    "nordics_additional_reports_and_helpers_present": true,
+    "direct_RCS_extraction_uses_no_Base": true
+  },
+  "execution_mode": "Python -I from outside project; sys.path contains the wheel, not the source project",
+  "wheel_module_origin": "/workspace/scratch/7b73b7d3e78c/kpi_from_base/dist/positive_balance_kpi-3.0.0-py3-none-any.whl/positive_balance_kpi/__init__.py",
+  "sample_checks": {
+    "belgium": {
+      "source_records": 12774,
+      "stock_amount": 5388037.47,
+      "remaining_amount": 113838.69
+    },
+    "nordics": {
+      "source_records": 16634,
+      "stock_amount": 733267.63,
+      "remaining_amount": 49328.81
+    },
+    "RCS": {
+      "currency": "ZAR",
+      "remaining_count": 71052,
+      "Base_read": false
+    }
+  }
+}

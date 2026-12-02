@@ -1,0 +1,26 @@
+{
+  "defaults": {
+    "reporting_date": "2026-06-30",
+    "stock_year": 2026,
+    "currency": "EUR",
+    "amount_unit": "units"
+  },
+  "files": {
+    "FRANCE_Q2.xlsx": {
+      "country": "France",
+      "manual_inputs": {
+        "KPI_2!C20": null,
+        "KPI_2!D20": null,
+        "KPI_2!E20": null,
+        "KPI_2!G34": null
+      }
+    },
+    "GERMANY_Q2.xlsx": {
+      "country": "Germany"
+    },
+    "COUNTRY_C_Q2.xlsx": {
+      "currency": "USD",
+      "country": "Country C"
+    }
+  }
+}

@@ -1,0 +1,226 @@
+{
+  "schema_version": "3.0",
+  "input_folder": "/workspace/scratch/7b73b7d3e78c/audit/mixed/Q2_2026",
+  "output_folder": "/workspace/scratch/7b73b7d3e78c/audit/mixed/output",
+  "exit_code": 0,
+  "summary": {
+    "files": 9,
+    "processed": 9,
+    "complete": 5,
+    "partial": 4,
+    "errors": 0,
+    "additional_reports": 4
+  },
+  "expected_but_not_supplied": [
+    "base/PORTUGAL.xlsx",
+    "base/UK.xlsx"
+  ],
+  "files": [
+    {
+      "relative_input": "base/AUSTRIA(1).xlsx",
+      "status": "complete",
+      "entity": "Austria",
+      "mode": "hybrid",
+      "currency": "EUR",
+      "reporting_date": "2026-06-30T00:00:00",
+      "unavailable_cells": [],
+      "not_reported_sections": [],
+      "issue_codes": [
+        "AUTHORITY_OLD_VINTAGE_DECEMBER",
+        "COUNT_AMOUNT_PERIOD_DIFFERENCE",
+        "FEBRUARY_28_CUTOFF",
+        "FORMULA_CACHE_FRESHNESS_UNKNOWN",
+        "HYBRID_SOURCE",
+        "INCLUSIVE_MIDNIGHT_BOUNDARIES",
+        "KPI3_MANUAL_SHEET",
+        "KPI3_TOTALS_DIFFER",
+        "MANUAL_REFUND_EXCEPTION",
+        "MONTHLY_PERIOD_LABEL_CONFLICT",
+        "NO_AS_OF_FILTER",
+        "OLD_STOCK_POPULATION_DIFFERENCE",
+        "REPORTED_TEXT_PLACEHOLDERS",
+        "UNUSED_DECISION_DATE"
+      ]
+    },
+    {
+      "relative_input": "base/BELGIUM(2).xlsx",
+      "status": "partial",
+      "entity": "Belgium",
+      "mode": "base",
+      "currency": "EUR",
+      "reporting_date": "2026-06-30T00:00:00",
+      "unavailable_cells": [
+        "KPI_2!C16",
+        "KPI_2!C18",
+        "KPI_2!C21",
+        "KPI_2!D21",
+        "KPI_2!E21",
+        "KPI_2!C20",
+        "KPI_2!D20",
+        "KPI_2!E20"
+      ],
+      "not_reported_sections": [],
+      "issue_codes": [
+        "AUTHORITY_OLD_VINTAGE_DECEMBER",
+        "COUNT_AMOUNT_PERIOD_DIFFERENCE",
+        "FEBRUARY_28_CUTOFF",
+        "FIXED_HISTORY_YEARS",
+        "INCLUSIVE_MIDNIGHT_BOUNDARIES",
+        "MANUAL_REFUND_EXCEPTION",
+        "MISSING_MANUAL_INPUT",
+        "MONTHLY_PERIOD_LABEL_CONFLICT",
+        "NONPOSITIVE_FIRST_AMOUNT_BAND",
+        "NO_AS_OF_FILTER",
+        "OLD_STOCK_POPULATION_DIFFERENCE",
+        "ZERO_DENOMINATORS"
+      ]
+    },
+    {
+      "relative_input": "base/FRANCE.xlsx",
+      "status": "partial",
+      "entity": "France",
+      "mode": "base",
+      "currency": "EUR",
+      "reporting_date": "2026-06-30T00:00:00",
+      "unavailable_cells": [
+        "KPI_2!C16",
+        "KPI_2!D16",
+        "KPI_2!C18",
+        "KPI_2!D18",
+        "KPI_2!C21",
+        "KPI_2!D21"
+      ],
+      "not_reported_sections": [],
+      "issue_codes": [
+        "COUNT_AMOUNT_PERIOD_DIFFERENCE",
+        "FEBRUARY_28_CUTOFF",
+        "FIXED_HISTORY_YEARS",
+        "INCLUSIVE_MIDNIGHT_BOUNDARIES",
+        "MANUAL_REFUND_EXCEPTION",
+        "MONTHLY_PERIOD_LABEL_CONFLICT",
+        "NO_AS_OF_FILTER",
+        "OLD_AMOUNT_COUNT_START_DIFFER",
+        "OLD_STOCK_POPULATION_DIFFERENCE",
+        "POTENTIAL_REFUND_STOCK_ONLY",
+        "ZERO_DENOMINATORS"
+      ]
+    },
+    {
+      "relative_input": "base/GERMANY.xlsx",
+      "status": "complete",
+      "entity": "Germany",
+      "mode": "base",
+      "currency": "EUR",
+      "reporting_date": "2026-06-30T00:00:00",
+      "unavailable_cells": [],
+      "not_reported_sections": [],
+      "issue_codes": [
+        "COUNT_AMOUNT_PERIOD_DIFFERENCE",
+        "FEBRUARY_28_CUTOFF",
+        "FIXED_HISTORY_YEARS",
+        "INCLUSIVE_MIDNIGHT_BOUNDARIES",
+        "MONTHLY_PERIOD_LABEL_CONFLICT",
+        "NO_AS_OF_FILTER",
+        "OLD_STOCK_POPULATION_DIFFERENCE",
+        "OPTIONAL_ONLY_ROWS_SKIPPED",
+        "TEXT_POSITIVE_DATE_EXCLUDED",
+        "UNUSED_DECISION_DATE"
+      ]
+    },
+    {
+      "relative_input": "base/NORDICS(1).xlsx",
+      "status": "complete",
+      "entity": "Nordics",
+      "mode": "base",
+      "currency": "EUR",
+      "reporting_date": "2026-06-30T00:00:00",
+      "unavailable_cells": [],
+      "not_reported_sections": [],
+      "issue_codes": [
+        "NORDICS_DATE_BOUNDARY_DIFFERENCES",
+        "NORDICS_FEBRUARY_REFUND_USES_MARCH",
+        "NORDICS_FIXED_CALENDAR",
+        "NORDICS_FIXED_SOURCE_RANGES",
+        "NORDICS_FLOW_NOTE_CONTRADICTION",
+        "NORDICS_LOCAL_BAND_BOUNDARY_DIFFERENCES",
+        "NORDICS_NONPOSITIVE_FIRST_BAND",
+        "NORDICS_NORWAY_EUR_SECTION_USES_NOK",
+        "NORDICS_OLD_AUTHORITY_CUTOFF"
+      ]
+    },
+    {
+      "relative_input": "base/SPAIN.xlsx",
+      "status": "partial",
+      "entity": "SPAIN",
+      "mode": "base",
+      "currency": "EUR",
+      "reporting_date": "2026-06-30T00:00:00",
+      "unavailable_cells": [
+        "KPI_2!C16",
+        "KPI_2!C18",
+        "KPI_2!C21"
+      ],
+      "not_reported_sections": [],
+      "issue_codes": [
+        "COUNT_AMOUNT_PERIOD_DIFFERENCE",
+        "FEBRUARY_28_CUTOFF",
+        "FIXED_HISTORY_YEARS",
+        "INCLUSIVE_MIDNIGHT_BOUNDARIES",
+        "MANUAL_REFUND_EXCEPTION",
+        "MONTHLY_PERIOD_LABEL_CONFLICT",
+        "NO_AS_OF_FILTER",
+        "OLD_STOCK_POPULATION_DIFFERENCE",
+        "ZERO_DENOMINATORS"
+      ]
+    },
+    {
+      "relative_input": "non_base/ITALY.xlsx",
+      "status": "complete",
+      "entity": "ITALY",
+      "mode": "non_base",
+      "currency": "EUR",
+      "reporting_date": "2026-06-30T00:00:00",
+      "unavailable_cells": [],
+      "not_reported_sections": [],
+      "issue_codes": [
+        "EXTERNAL_WORKBOOK_LINKS",
+        "FORMULA_CACHE_FRESHNESS_UNKNOWN"
+      ]
+    },
+    {
+      "relative_input": "non_base/RCS(2).xlsx",
+      "status": "complete",
+      "entity": "South Africa",
+      "mode": "non_base",
+      "currency": "ZAR",
+      "reporting_date": "2026-06-30T00:00:00",
+      "unavailable_cells": [],
+      "not_reported_sections": [],
+      "issue_codes": [
+        "AMOUNT_BAND_ALLOCATION_REQUIRES_REVIEW",
+        "FORMULA_CACHE_FRESHNESS_UNKNOWN",
+        "SOURCE_CURRENCY_LABELS_DIFFER"
+      ]
+    },
+    {
+      "relative_input": "non_base/ROMANIA(1).xlsx",
+      "status": "partial",
+      "entity": "ROMANIA",
+      "mode": "alternate",
+      "currency": "EUR",
+      "reporting_date": "2026-06-30T00:00:00",
+      "unavailable_cells": [],
+      "not_reported_sections": [
+        "KPI_1.stock_amount",
+        "KPI_1.stock_contract_count",
+        "KPI_2.efficiency_by_vintage",
+        "KPI_2.efficiency_by_month"
+      ],
+      "issue_codes": [
+        "ALTERNATIVE_ROMANIA_LAYOUT",
+        "FORMULA_CACHE_FRESHNESS_UNKNOWN",
+        "SOURCE_NUMBER_FORMAT_CURRENCY_CONFLICT"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "schema_version": "3.0",
+  "defaults": {
+    "reporting_date": "2026-06-30",
+    "stock_year": 2026,
+    "amount_unit": "units",
+    "workbook_parameters": false,
+    "workbook_manual_inputs": false
+  },
+  "files": {
+    "base/BELGIUM.xlsx": {
+      "profile": "belgium",
+      "country": "Belgium",
+      "currency": "EUR",
+      "manual_inputs": {
+        "KPI_2!C20": null,
+        "KPI_2!D20": null,
+        "KPI_2!E20": null,
+        "KPI_2!G34": null
+      }
+    },
+    "base/GERMANY.xlsx": {
+      "profile": "germany",
+      "country": "Germany",
+      "currency": "EUR",
+      "manual_inputs": {
+        "KPI_2!C20": null,
+        "KPI_2!D20": null,
+        "KPI_2!E20": null
+      }
+    },
+    "base/NORDICS.xlsx": {
+      "profile": "nordics",
+      "country": "Nordics",
+      "currency": "EUR",
+      "fx_rates": {
+        "SEK": 0.09014,
+        "DKK": 0.13379,
+        "NOK": 0.08841
+      },
+      "manual_inputs": {}
+    }
+  },
+  "notes": [
+    "Adapt files keys to the actual selected inputs; unused keys are rejected.",
+    "Manual nulls stay unavailable. Supply verified values, including zero only when known.",
+    "These FX rates are the supplied Nordics workbook values for 2026-06-30 only, expressed as EUR per local unit. Supply the correct rates for a different reporting date.",
+    "Austria Base-only files cannot recreate manually reported KPI_3 without explicit inputs. Full Austria workbooks are handled in hybrid mode.",
+    "A previously frozen standard profile can be selected as profile=../../profiles/uk.json; paths are relative to this config file."
+  ]
+}

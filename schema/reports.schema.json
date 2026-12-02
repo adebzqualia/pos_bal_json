@@ -1,0 +1,427 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "urn:positive-balance-reports:3.0",
+  "title": "Uniform positive-balance report batch",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "input_folder",
+    "summary",
+    "reports",
+    "errors"
+  ],
+  "properties": {
+    "schema_version": {
+      "const": "3.0"
+    },
+    "input_folder": {
+      "type": "string"
+    },
+    "summary": {
+      "type": "object",
+      "required": [
+        "files",
+        "processed",
+        "complete",
+        "partial",
+        "errors",
+        "additional_reports"
+      ]
+    },
+    "reports": {
+      "type": "array",
+      "items": {
+        "$ref": "#/$defs/report"
+      }
+    },
+    "errors": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "relative_input",
+          "status",
+          "error"
+        ]
+      }
+    }
+  },
+  "$defs": {
+    "metric": {
+      "type": "object",
+      "required": [
+        "value",
+        "status",
+        "unit",
+        "source_address"
+      ],
+      "properties": {
+        "value": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "reported",
+            "computed",
+            "literal",
+            "parameter",
+            "manual_input",
+            "not_reported",
+            "unavailable",
+            "undefined",
+            "error"
+          ]
+        },
+        "unit": {
+          "type": "object",
+          "required": [
+            "kind"
+          ],
+          "properties": {
+            "kind": {
+              "enum": [
+                "amount",
+                "count",
+                "ratio",
+                "label",
+                "date",
+                "mixed"
+              ]
+            },
+            "currency": {
+              "type": "string"
+            },
+            "scale": {
+              "type": "number"
+            }
+          }
+        },
+        "source_address": {
+          "type": "string"
+        },
+        "percentage_value": {
+          "type": "number"
+        },
+        "exact_decimal": {
+          "type": "string"
+        }
+      }
+    },
+    "section": {
+      "type": "object",
+      "required": [
+        "id",
+        "status",
+        "columns",
+        "rows"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "available",
+            "partial",
+            "not_reported"
+          ]
+        },
+        "columns": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              }
+            }
+          }
+        },
+        "rows": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": [
+              "id",
+              "kind",
+              "values"
+            ],
+            "properties": {
+              "id": {
+                "type": "string"
+              },
+              "kind": {
+                "type": "string"
+              },
+              "values": {
+                "type": "object",
+                "additionalProperties": {
+                  "$ref": "#/$defs/metric"
+                }
+              }
+            }
+          }
+        }
+      }
+    },
+    "group": {
+      "type": "object",
+      "required": [
+        "entity",
+        "currency",
+        "amount_scale",
+        "reporting_date",
+        "kpis",
+        "additional_sections"
+      ],
+      "properties": {
+        "entity": {
+          "type": "string"
+        },
+        "currency": {
+          "type": "string",
+          "pattern": "^[A-Z]{3}$"
+        },
+        "amount_scale": {
+          "enum": [
+            1,
+            1000
+          ]
+        },
+        "reporting_date": {
+          "type": "string"
+        },
+        "kpis": {
+          "type": "object",
+          "required": [
+            "KPI_1",
+            "KPI_2",
+            "KPI_3"
+          ],
+          "properties": {
+            "KPI_1": {
+              "type": "object",
+              "required": [
+                "id",
+                "status",
+                "sections"
+              ],
+              "properties": {
+                "id": {
+                  "const": "KPI_1"
+                },
+                "status": {
+                  "enum": [
+                    "available",
+                    "partial",
+                    "not_reported"
+                  ]
+                },
+                "sections": {
+                  "type": "object",
+                  "required": [
+                    "stock_amount",
+                    "stock_contract_count"
+                  ],
+                  "properties": {
+                    "stock_amount": {
+                      "$ref": "#/$defs/section"
+                    },
+                    "stock_contract_count": {
+                      "$ref": "#/$defs/section"
+                    }
+                  }
+                }
+              }
+            },
+            "KPI_2": {
+              "type": "object",
+              "required": [
+                "id",
+                "status",
+                "sections"
+              ],
+              "properties": {
+                "id": {
+                  "const": "KPI_2"
+                },
+                "status": {
+                  "enum": [
+                    "available",
+                    "partial",
+                    "not_reported"
+                  ]
+                },
+                "sections": {
+                  "type": "object",
+                  "required": [
+                    "efficiency_by_vintage",
+                    "efficiency_by_month"
+                  ],
+                  "properties": {
+                    "efficiency_by_vintage": {
+                      "$ref": "#/$defs/section"
+                    },
+                    "efficiency_by_month": {
+                      "$ref": "#/$defs/section"
+                    }
+                  }
+                }
+              }
+            },
+            "KPI_3": {
+              "type": "object",
+              "required": [
+                "id",
+                "status",
+                "sections"
+              ],
+              "properties": {
+                "id": {
+                  "const": "KPI_3"
+                },
+                "status": {
+                  "enum": [
+                    "available",
+                    "partial",
+                    "not_reported"
+                  ]
+                },
+                "sections": {
+                  "type": "object",
+                  "required": [
+                    "balances_by_amount",
+                    "balances_by_positive_balance_date"
+                  ],
+                  "properties": {
+                    "balances_by_amount": {
+                      "$ref": "#/$defs/section"
+                    },
+                    "balances_by_positive_balance_date": {
+                      "$ref": "#/$defs/section"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "additional_sections": {
+          "type": "array",
+          "items": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "report": {
+      "allOf": [
+        {
+          "$ref": "#/$defs/group"
+        },
+        {
+          "type": "object",
+          "required": [
+            "schema_version",
+            "input_file",
+            "source",
+            "parameters",
+            "additional_reports",
+            "source_sheets",
+            "quality",
+            "calculation_helpers"
+          ],
+          "properties": {
+            "schema_version": {
+              "const": "3.0"
+            },
+            "source": {
+              "type": "object",
+              "required": [
+                "file",
+                "folder",
+                "mode",
+                "sheet_methods"
+              ]
+            },
+            "additional_reports": {
+              "type": "array",
+              "items": {
+                "$ref": "#/$defs/group"
+              }
+            },
+            "source_sheets": {
+              "type": "object",
+              "additionalProperties": {
+                "type": "object",
+                "required": [
+                  "cells"
+                ],
+                "properties": {
+                  "cells": {
+                    "type": "object",
+                    "additionalProperties": {
+                      "type": "object",
+                      "required": [
+                        "value",
+                        "status",
+                        "number_format"
+                      ]
+                    }
+                  }
+                }
+              }
+            },
+            "quality": {
+              "type": "object",
+              "required": [
+                "status",
+                "unavailable_cells",
+                "not_reported_sections",
+                "issues"
+              ],
+              "properties": {
+                "status": {
+                  "enum": [
+                    "complete",
+                    "partial"
+                  ]
+                },
+                "unavailable_cells": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "not_reported_sections": {
+                  "type": "array",
+                  "items": {
+                    "type": "string"
+                  }
+                },
+                "issues": {
+                  "type": "array",
+                  "items": {
+                    "type": "object",
+                    "required": [
+                      "code"
+                    ]
+                  }
+                }
+              }
+            },
+            "calculation_helpers": {
+              "type": "object"
+            }
+          }
+        }
+      ]
+    }
+  }
+}

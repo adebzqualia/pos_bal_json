@@ -1,0 +1,70 @@
+{
+  "status": "passed",
+  "method": "Every nonempty non-Base cell, saved value, formula and number format compared against independent openpyxl loading; Base XML never read by production reader.",
+  "files": [
+    {
+      "file": "GERMANY.xlsx",
+      "classification": "base",
+      "cells_checked": 350,
+      "differences": [],
+      "base_xml_read": false
+    },
+    {
+      "file": "BELGIUM(2).xlsx",
+      "classification": "base",
+      "cells_checked": 343,
+      "differences": [],
+      "base_xml_read": false
+    },
+    {
+      "file": "AUSTRIA(1).xlsx",
+      "classification": "hybrid",
+      "cells_checked": 347,
+      "differences": [],
+      "base_xml_read": false
+    },
+    {
+      "file": "FRANCE.xlsx",
+      "classification": "base",
+      "cells_checked": 348,
+      "differences": [],
+      "base_xml_read": false
+    },
+    {
+      "file": "ITALY.xlsx",
+      "classification": "non_base",
+      "cells_checked": 477,
+      "differences": [],
+      "base_xml_read": false
+    },
+    {
+      "file": "SPAIN.xlsx",
+      "classification": "base",
+      "cells_checked": 349,
+      "differences": [],
+      "base_xml_read": false
+    },
+    {
+      "file": "NORDICS(1).xlsx",
+      "classification": "base",
+      "cells_checked": 2250,
+      "differences": [],
+      "base_xml_read": false
+    },
+    {
+      "file": "RCS(2).xlsx",
+      "classification": "non_base",
+      "cells_checked": 336,
+      "differences": [],
+      "base_xml_read": false
+    },
+    {
+      "file": "ROMANIA(1).xlsx",
+      "classification": "alternate",
+      "cells_checked": 136,
+      "differences": [],
+      "base_xml_read": false
+    }
+  ],
+  "total_cells_checked": 4936
+}

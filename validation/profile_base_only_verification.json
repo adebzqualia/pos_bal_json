@@ -1,0 +1,152 @@
+{
+  "belgium": {
+    "file": "BELGIUM(2).xlsx",
+    "checks": {
+      "only_Base_sheet": true,
+      "no_defined_names": true,
+      "all_serialized_cells_identical": true,
+      "statistics_identical": true,
+      "issues_identical": true,
+      "completeness_identical": true,
+      "no_KPI_cache_inputs": true
+    },
+    "records": 12774,
+    "expected_unavailable_cells_without_manual_inputs": 17,
+    "extraction": {
+      "source": "BELGIUM(2).xlsx",
+      "destination": "/workspace/scratch/7b73b7d3e78c/audit/mixed/base_only/belgium.xlsx",
+      "sheet_names": [
+        "Base"
+      ],
+      "removed_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3",
+        "Date calculation"
+      ],
+      "worksheet_bytes_preserved": true,
+      "defined_names_removed": true,
+      "bytes": 1045977
+    }
+  },
+  "france": {
+    "file": "FRANCE.xlsx",
+    "checks": {
+      "only_Base_sheet": true,
+      "no_defined_names": true,
+      "all_serialized_cells_identical": true,
+      "statistics_identical": true,
+      "issues_identical": true,
+      "completeness_identical": true,
+      "no_KPI_cache_inputs": true
+    },
+    "records": 8226,
+    "expected_unavailable_cells_without_manual_inputs": 19,
+    "extraction": {
+      "source": "FRANCE.xlsx",
+      "destination": "/workspace/scratch/7b73b7d3e78c/audit/mixed/base_only/france.xlsx",
+      "sheet_names": [
+        "Base"
+      ],
+      "removed_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3",
+        "Date calculation"
+      ],
+      "worksheet_bytes_preserved": true,
+      "defined_names_removed": true,
+      "bytes": 395478
+    }
+  },
+  "spain": {
+    "file": "SPAIN.xlsx",
+    "checks": {
+      "only_Base_sheet": true,
+      "no_defined_names": true,
+      "all_serialized_cells_identical": true,
+      "statistics_identical": true,
+      "issues_identical": true,
+      "completeness_identical": true,
+      "no_KPI_cache_inputs": true
+    },
+    "records": 192,
+    "expected_unavailable_cells_without_manual_inputs": 17,
+    "extraction": {
+      "source": "SPAIN.xlsx",
+      "destination": "/workspace/scratch/7b73b7d3e78c/audit/mixed/base_only/spain.xlsx",
+      "sheet_names": [
+        "Base"
+      ],
+      "removed_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3",
+        "Date calculation"
+      ],
+      "worksheet_bytes_preserved": true,
+      "defined_names_removed": true,
+      "bytes": 20188
+    }
+  },
+  "germany": {
+    "file": "GERMANY.xlsx",
+    "checks": {
+      "only_Base_sheet": true,
+      "no_defined_names": true,
+      "all_serialized_cells_identical": true,
+      "statistics_identical": true,
+      "issues_identical": true,
+      "completeness_identical": true,
+      "no_KPI_cache_inputs": true
+    },
+    "records": 15390,
+    "expected_unavailable_cells_without_manual_inputs": 6,
+    "extraction": {
+      "source": "GERMANY.xlsx",
+      "destination": "/workspace/scratch/7b73b7d3e78c/audit/mixed/base_only/germany.xlsx",
+      "sheet_names": [
+        "Base"
+      ],
+      "removed_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3",
+        "Date calculation"
+      ],
+      "worksheet_bytes_preserved": true,
+      "defined_names_removed": true,
+      "bytes": 919973
+    }
+  },
+  "austria": {
+    "file": "AUSTRIA(1).xlsx",
+    "checks": {
+      "only_Base_sheet": true,
+      "no_defined_names": true,
+      "all_serialized_cells_identical": true,
+      "statistics_identical": true,
+      "issues_identical": true,
+      "completeness_identical": true,
+      "no_KPI_cache_inputs": true
+    },
+    "records": 6041,
+    "expected_unavailable_cells_without_manual_inputs": 49,
+    "extraction": {
+      "source": "AUSTRIA(1).xlsx",
+      "destination": "/workspace/scratch/7b73b7d3e78c/audit/mixed/base_only/austria.xlsx",
+      "sheet_names": [
+        "Base"
+      ],
+      "removed_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3",
+        "Date calculation"
+      ],
+      "worksheet_bytes_preserved": true,
+      "defined_names_removed": true,
+      "bytes": 299572
+    }
+  }
+}

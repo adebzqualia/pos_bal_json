@@ -1,0 +1,94 @@
+{
+  "status": "passed",
+  "description": "Actual CLI recursive batch with two worker processes, duplicate basenames in distinct folders, and one intentionally corrupt synthetic workbook.",
+  "template_id": "positive-balance-reference-v2",
+  "reference_sha256": "257726ca8c088cc168d9552dee84f84b2a49a0da06580deae479fca4a1e30fc1",
+  "fixtures_are_synthetic": true,
+  "valid_fixture_sheets": [
+    "Base"
+  ],
+  "command_with_scratch_root_omitted": [
+    "python",
+    "-m",
+    "positive_balance_kpi",
+    "recursive_inputs",
+    "--output-dir",
+    "recursive_reports",
+    "--country-from-filename",
+    "--reporting-date",
+    "2026-06-30",
+    "--stock-year",
+    "2026",
+    "--currency",
+    "EUR",
+    "--amount-unit",
+    "units",
+    "--recursive",
+    "--jobs",
+    "2"
+  ],
+  "exit_code": 2,
+  "jobs": 2,
+  "recursive": true,
+  "summary": {
+    "total": 3,
+    "ok": 0,
+    "partial": 2,
+    "errors": 1
+  },
+  "files": [
+    {
+      "relative_input": "BROKEN.xlsx",
+      "relative_output": "BROKEN.json",
+      "status": "error",
+      "exit_code": 2,
+      "error": {
+        "type": "BadZipFile",
+        "message": "File is not a zip file"
+      }
+    },
+    {
+      "relative_input": "FRANCE.xlsx",
+      "relative_output": "FRANCE.json",
+      "status": "partial",
+      "exit_code": 0,
+      "controls": {
+        "records": 8,
+        "stock_amount": 550,
+        "stock_count": 8,
+        "kpi2_remaining_amount": 300,
+        "kpi3_amount_band_count": 4,
+        "kpi3_amount_band_amount": 320,
+        "kpi3_date_count": 4,
+        "kpi3_date_amount": 320
+      }
+    },
+    {
+      "relative_input": "sub/FRANCE.xlsx",
+      "relative_output": "sub/FRANCE.json",
+      "status": "partial",
+      "exit_code": 0,
+      "controls": {
+        "records": 8,
+        "stock_amount": 550,
+        "stock_count": 8,
+        "kpi2_remaining_amount": 300,
+        "kpi3_amount_band_count": 4,
+        "kpi3_amount_band_amount": 320,
+        "kpi3_date_count": 4,
+        "kpi3_date_amount": 320
+      }
+    }
+  ],
+  "checks": {
+    "two_workers_requested_and_recorded": true,
+    "recursive_processing_requested_and_recorded": true,
+    "two_valid_files_and_one_isolated_error": true,
+    "failure_exit_code_two": true,
+    "duplicate_basenames_keep_separate_relative_outputs": true,
+    "both_valid_results_match_hand_calculated_controls": true,
+    "both_valid_results_match_all_metrics": true,
+    "corrupt_input_is_flagged": true,
+    "no_output_report_invented_for_corrupt_input": true
+  }
+}

@@ -1,0 +1,681 @@
+{
+  "validation_schema_version": "1.0",
+  "created_utc": "2026-12-01T15:25:18.384593+00:00",
+  "status": "passed",
+  "input_folder": "/workspace/scratch/7b73b7d3e78c/audit/mixed/Q2_2026",
+  "reports_file": "/workspace/scratch/7b73b7d3e78c/kpi_from_base/examples/reports_Q2_2026.json",
+  "config_file": "/workspace/scratch/7b73b7d3e78c/audit/mixed/Q2_2026/config.json",
+  "reports_sha256": "8babba673dd987fe5ec295de9c1680b26324e119681d78401e4b1577931f4ff4",
+  "method": {
+    "reader": "Independent openpyxl formula and data_only views; no production reader imports",
+    "scope": "Every original nonempty KPI/prefixed-KPI cell, Romania's three alternative sheets, and every normalized metric",
+    "comparison": "Retained original formula/literal/format and value versus the source's saved result; normalized metrics versus retained cells",
+    "absolute_tolerance": "1E-7",
+    "relative_tolerance": "1E-12",
+    "numeric_acceptance": "abs(actual-expected) <= max(abs_tolerance, rel_tolerance * max(abs(actual), abs(expected)))",
+    "native_excel_recalculation_performed": false,
+    "cache_freshness_verified": false,
+    "base_records_read": false,
+    "limitations": [
+      "Agreement with saved values does not prove that Excel recalculated those values recently.",
+      "Missing manual inputs and original Excel errors are expected unavailability, not successful numeric matches.",
+      "Absent source sections and unprovided files are listed explicitly; their values are not invented.",
+      "This tool checks retention and normalization; independent Base-only and formula-semantics tests are separate."
+    ]
+  },
+  "totals": {
+    "added_missing_manual_placeholders": 3,
+    "added_reporting_cells": 3,
+    "blank_not_reported_metric_positions": 972,
+    "customer_records_read": 0,
+    "differences": 0,
+    "expected_files_not_supplied": 2,
+    "expected_missing_manual_dependency": 3,
+    "expected_missing_manual_input": 3,
+    "expected_source_errors": 11,
+    "files_failed": 0,
+    "files_passed": 9,
+    "files_validated": 9,
+    "formula_text_matches": 2655,
+    "input_files": 9,
+    "literal_metadata_matches": 1738,
+    "normalized_metrics_checked": 3928,
+    "normalized_metrics_matched": 3928,
+    "normalized_nonnumeric_text_positions": 22,
+    "normalized_placeholder_positions": 4,
+    "not_reported_sections": 8,
+    "number_format_matches": 4393,
+    "original_excel_errors": 12,
+    "original_formula_cells": 2655,
+    "original_literal_cells": 1738,
+    "original_nonempty_cells": 4393,
+    "report_objects": 9,
+    "reporting_sheets": 36,
+    "retained_original_cells": 4393,
+    "saved_date_matches": 127,
+    "saved_numeric_matches": 3013,
+    "saved_text_or_other_matches": 1239,
+    "saved_value_matches": 4379,
+    "validation_errors": 0
+  },
+  "files": [
+    {
+      "relative_input": "base/AUSTRIA(1).xlsx",
+      "entity": "Austria",
+      "mode": "hybrid",
+      "status": "passed",
+      "counters": {
+        "blank_not_reported_metric_positions": 75,
+        "differences": 0,
+        "formula_text_matches": 167,
+        "literal_metadata_matches": 138,
+        "normalized_metrics_checked": 262,
+        "normalized_metrics_matched": 262,
+        "normalized_nonnumeric_text_positions": 2,
+        "normalized_placeholder_positions": 4,
+        "number_format_matches": 305,
+        "original_formula_cells": 167,
+        "original_literal_cells": 138,
+        "original_nonempty_cells": 305,
+        "reporting_sheets": 3,
+        "retained_original_cells": 305,
+        "saved_date_matches": 10,
+        "saved_numeric_matches": 196,
+        "saved_text_or_other_matches": 99,
+        "saved_value_matches": 305,
+        "validation_errors": 0
+      },
+      "expected_unavailable": [],
+      "missing_sections": [],
+      "reporting_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "source_sha256": "a0ed5a6f53c5a306bcef61b2822c81b36884320017fbdd6063bce8001e5db379",
+      "reader_warnings": [
+        "Print area cannot be set to Defined name: KPI_2!$A:$H."
+      ],
+      "customer_records_read": 0,
+      "directly_reported_sheets": [
+        "KPI_3"
+      ],
+      "base_calculated_sheets": [
+        "KPI_1",
+        "KPI_2"
+      ],
+      "report_quality_status": "complete"
+    },
+    {
+      "relative_input": "base/BELGIUM(2).xlsx",
+      "entity": "Belgium",
+      "mode": "base",
+      "status": "passed",
+      "counters": {
+        "added_missing_manual_placeholders": 3,
+        "added_reporting_cells": 3,
+        "blank_not_reported_metric_positions": 75,
+        "differences": 0,
+        "expected_missing_manual_dependency": 3,
+        "expected_missing_manual_input": 3,
+        "expected_source_errors": 2,
+        "formula_text_matches": 201,
+        "literal_metadata_matches": 100,
+        "normalized_metrics_checked": 262,
+        "normalized_metrics_matched": 262,
+        "normalized_nonnumeric_text_positions": 2,
+        "number_format_matches": 301,
+        "original_excel_errors": 3,
+        "original_formula_cells": 201,
+        "original_literal_cells": 100,
+        "original_nonempty_cells": 301,
+        "reporting_sheets": 3,
+        "retained_original_cells": 301,
+        "saved_date_matches": 10,
+        "saved_numeric_matches": 192,
+        "saved_text_or_other_matches": 94,
+        "saved_value_matches": 296,
+        "validation_errors": 0
+      },
+      "expected_unavailable": [
+        {
+          "source_address": "KPI_2!C16",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        },
+        {
+          "source_address": "KPI_2!C18",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        },
+        {
+          "source_address": "KPI_2!C21",
+          "kind": "missing_manual_dependency",
+          "missing_inputs": [
+            "KPI_2!C20"
+          ],
+          "saved_value": "#DIV/0!"
+        },
+        {
+          "source_address": "KPI_2!D21",
+          "kind": "missing_manual_dependency",
+          "missing_inputs": [
+            "KPI_2!D20"
+          ],
+          "saved_value": -0.00035597873674781945
+        },
+        {
+          "source_address": "KPI_2!E21",
+          "kind": "missing_manual_dependency",
+          "missing_inputs": [
+            "KPI_2!E20"
+          ],
+          "saved_value": -0.014447444313883137
+        },
+        {
+          "source_address": "KPI_2!C20",
+          "kind": "missing_manual_input",
+          "original_cell_blank": true,
+          "missing_inputs": [
+            "KPI_2!C20"
+          ]
+        },
+        {
+          "source_address": "KPI_2!D20",
+          "kind": "missing_manual_input",
+          "original_cell_blank": true,
+          "missing_inputs": [
+            "KPI_2!D20"
+          ]
+        },
+        {
+          "source_address": "KPI_2!E20",
+          "kind": "missing_manual_input",
+          "original_cell_blank": true,
+          "missing_inputs": [
+            "KPI_2!E20"
+          ]
+        }
+      ],
+      "missing_sections": [],
+      "reporting_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "source_sha256": "3d911daeaafbce66f924e404ad21ac90d56d087d0bec76bb919f27c1fca7f276",
+      "reader_warnings": [
+        "Print area cannot be set to Defined name: KPI_2!$A:$H."
+      ],
+      "customer_records_read": 0,
+      "directly_reported_sheets": [],
+      "base_calculated_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "report_quality_status": "partial"
+    },
+    {
+      "relative_input": "base/FRANCE.xlsx",
+      "entity": "France",
+      "mode": "base",
+      "status": "passed",
+      "counters": {
+        "blank_not_reported_metric_positions": 75,
+        "differences": 0,
+        "expected_source_errors": 6,
+        "formula_text_matches": 201,
+        "literal_metadata_matches": 105,
+        "normalized_metrics_checked": 262,
+        "normalized_metrics_matched": 262,
+        "normalized_nonnumeric_text_positions": 2,
+        "number_format_matches": 306,
+        "original_excel_errors": 6,
+        "original_formula_cells": 201,
+        "original_literal_cells": 105,
+        "original_nonempty_cells": 306,
+        "reporting_sheets": 3,
+        "retained_original_cells": 306,
+        "saved_date_matches": 10,
+        "saved_numeric_matches": 195,
+        "saved_text_or_other_matches": 95,
+        "saved_value_matches": 300,
+        "validation_errors": 0
+      },
+      "expected_unavailable": [
+        {
+          "source_address": "KPI_2!C16",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        },
+        {
+          "source_address": "KPI_2!D16",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        },
+        {
+          "source_address": "KPI_2!C18",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        },
+        {
+          "source_address": "KPI_2!D18",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        },
+        {
+          "source_address": "KPI_2!C21",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        },
+        {
+          "source_address": "KPI_2!D21",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        }
+      ],
+      "missing_sections": [],
+      "reporting_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "source_sha256": "39a6cc21f45cb87e9bf3c63f07334020a9c4efefb3d2e0db1314d52d52b48d78",
+      "reader_warnings": [
+        "Print area cannot be set to Defined name: KPI_2!$A:$H."
+      ],
+      "customer_records_read": 0,
+      "directly_reported_sheets": [],
+      "base_calculated_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "report_quality_status": "partial"
+    },
+    {
+      "relative_input": "base/GERMANY.xlsx",
+      "entity": "Germany",
+      "mode": "base",
+      "status": "passed",
+      "counters": {
+        "blank_not_reported_metric_positions": 75,
+        "differences": 0,
+        "formula_text_matches": 204,
+        "literal_metadata_matches": 104,
+        "normalized_metrics_checked": 264,
+        "normalized_metrics_matched": 264,
+        "normalized_nonnumeric_text_positions": 2,
+        "number_format_matches": 308,
+        "original_formula_cells": 204,
+        "original_literal_cells": 104,
+        "original_nonempty_cells": 308,
+        "reporting_sheets": 3,
+        "retained_original_cells": 308,
+        "saved_date_matches": 10,
+        "saved_numeric_matches": 202,
+        "saved_text_or_other_matches": 96,
+        "saved_value_matches": 308,
+        "validation_errors": 0
+      },
+      "expected_unavailable": [],
+      "missing_sections": [],
+      "reporting_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "source_sha256": "486be1db299256318a60dcd742eeabb2c12b402a13b93446e48815a20ed37c4b",
+      "reader_warnings": [
+        "Print area cannot be set to Defined name: KPI_2!$A:$H."
+      ],
+      "customer_records_read": 0,
+      "directly_reported_sheets": [],
+      "base_calculated_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "report_quality_status": "complete"
+    },
+    {
+      "relative_input": "base/NORDICS(1).xlsx",
+      "entity": "Nordics",
+      "mode": "base",
+      "status": "passed",
+      "counters": {
+        "blank_not_reported_metric_positions": 408,
+        "differences": 0,
+        "formula_text_matches": 1443,
+        "literal_metadata_matches": 516,
+        "normalized_metrics_checked": 1771,
+        "normalized_metrics_matched": 1771,
+        "normalized_nonnumeric_text_positions": 8,
+        "number_format_matches": 1959,
+        "original_formula_cells": 1443,
+        "original_literal_cells": 516,
+        "original_nonempty_cells": 1959,
+        "reporting_sheets": 12,
+        "retained_original_cells": 1959,
+        "saved_date_matches": 36,
+        "saved_numeric_matches": 1436,
+        "saved_text_or_other_matches": 487,
+        "saved_value_matches": 1959,
+        "validation_errors": 0
+      },
+      "expected_unavailable": [],
+      "missing_sections": [],
+      "reporting_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3",
+        "DEN_KPI_1",
+        "DEN_KPI_2",
+        "DEN_KPI_3",
+        "SWE_KPI_1",
+        "SWE_KPI_2",
+        "SWE_KPI_3",
+        "NOR_KPI_1",
+        "NOR_KPI_2",
+        "NOR_KPI_3"
+      ],
+      "source_sha256": "a1421e96e92ca2638e88c5beb74d6d01d084c796743287276f785c1e92d29636",
+      "reader_warnings": [
+        "Print area cannot be set to Defined name: KPI_2!$A:$H."
+      ],
+      "customer_records_read": 0,
+      "directly_reported_sheets": [],
+      "base_calculated_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3",
+        "DEN_KPI_1",
+        "DEN_KPI_2",
+        "DEN_KPI_3",
+        "SWE_KPI_1",
+        "SWE_KPI_2",
+        "SWE_KPI_3",
+        "NOR_KPI_1",
+        "NOR_KPI_2",
+        "NOR_KPI_3"
+      ],
+      "report_quality_status": "complete"
+    },
+    {
+      "relative_input": "base/SPAIN.xlsx",
+      "entity": "SPAIN",
+      "mode": "base",
+      "status": "passed",
+      "counters": {
+        "blank_not_reported_metric_positions": 75,
+        "differences": 0,
+        "expected_source_errors": 3,
+        "formula_text_matches": 202,
+        "literal_metadata_matches": 105,
+        "normalized_metrics_checked": 262,
+        "normalized_metrics_matched": 262,
+        "normalized_nonnumeric_text_positions": 2,
+        "number_format_matches": 307,
+        "original_excel_errors": 3,
+        "original_formula_cells": 202,
+        "original_literal_cells": 105,
+        "original_nonempty_cells": 307,
+        "reporting_sheets": 3,
+        "retained_original_cells": 307,
+        "saved_date_matches": 10,
+        "saved_numeric_matches": 197,
+        "saved_text_or_other_matches": 97,
+        "saved_value_matches": 304,
+        "validation_errors": 0
+      },
+      "expected_unavailable": [
+        {
+          "source_address": "KPI_2!C16",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        },
+        {
+          "source_address": "KPI_2!C18",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        },
+        {
+          "source_address": "KPI_2!C21",
+          "kind": "source_excel_error",
+          "excel_error": "#DIV/0!",
+          "status": "undefined"
+        }
+      ],
+      "missing_sections": [],
+      "reporting_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "source_sha256": "6ddce960489315900cb51c12f50322532d5529288da7aaba0b77f13017d5ad98",
+      "reader_warnings": [
+        "Print area cannot be set to Defined name: KPI_2!$A:$H."
+      ],
+      "customer_records_read": 0,
+      "directly_reported_sheets": [],
+      "base_calculated_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "report_quality_status": "partial"
+    },
+    {
+      "relative_input": "non_base/ITALY.xlsx",
+      "entity": "ITALY",
+      "mode": "non_base",
+      "status": "passed",
+      "counters": {
+        "blank_not_reported_metric_positions": 102,
+        "differences": 0,
+        "formula_text_matches": 197,
+        "literal_metadata_matches": 280,
+        "normalized_metrics_checked": 457,
+        "normalized_metrics_matched": 457,
+        "normalized_nonnumeric_text_positions": 2,
+        "number_format_matches": 477,
+        "original_formula_cells": 197,
+        "original_literal_cells": 280,
+        "original_nonempty_cells": 477,
+        "reporting_sheets": 3,
+        "retained_original_cells": 477,
+        "saved_date_matches": 28,
+        "saved_numeric_matches": 337,
+        "saved_text_or_other_matches": 112,
+        "saved_value_matches": 477,
+        "validation_errors": 0
+      },
+      "expected_unavailable": [],
+      "missing_sections": [],
+      "reporting_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "source_sha256": "8d18cda188b08c83066dbb1d39bda82bdfa22634feef75c9cdd40ad905c66143",
+      "reader_warnings": [],
+      "customer_records_read": 0,
+      "directly_reported_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "base_calculated_sheets": [],
+      "report_quality_status": "complete"
+    },
+    {
+      "relative_input": "non_base/RCS(2).xlsx",
+      "entity": "South Africa",
+      "mode": "non_base",
+      "status": "passed",
+      "counters": {
+        "blank_not_reported_metric_positions": 87,
+        "differences": 0,
+        "formula_text_matches": 24,
+        "literal_metadata_matches": 270,
+        "normalized_metrics_checked": 260,
+        "normalized_metrics_matched": 260,
+        "normalized_nonnumeric_text_positions": 2,
+        "number_format_matches": 294,
+        "original_formula_cells": 24,
+        "original_literal_cells": 270,
+        "original_nonempty_cells": 294,
+        "reporting_sheets": 3,
+        "retained_original_cells": 294,
+        "saved_date_matches": 10,
+        "saved_numeric_matches": 185,
+        "saved_text_or_other_matches": 99,
+        "saved_value_matches": 294,
+        "validation_errors": 0
+      },
+      "expected_unavailable": [],
+      "missing_sections": [],
+      "reporting_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "source_sha256": "fec1369efb1dca9d0b5c493fba2f142a805635077ff0c601f598c6bbce882d8a",
+      "reader_warnings": [
+        "Print area cannot be set to Defined name: KPI_2!$A:$H."
+      ],
+      "customer_records_read": 0,
+      "directly_reported_sheets": [
+        "KPI_1",
+        "KPI_2",
+        "KPI_3"
+      ],
+      "base_calculated_sheets": [],
+      "report_quality_status": "complete"
+    },
+    {
+      "relative_input": "non_base/ROMANIA(1).xlsx",
+      "entity": "ROMANIA",
+      "mode": "alternate",
+      "status": "passed",
+      "counters": {
+        "differences": 0,
+        "formula_text_matches": 16,
+        "literal_metadata_matches": 120,
+        "normalized_metrics_checked": 128,
+        "normalized_metrics_matched": 128,
+        "not_reported_sections": 8,
+        "number_format_matches": 136,
+        "original_formula_cells": 16,
+        "original_literal_cells": 120,
+        "original_nonempty_cells": 136,
+        "reporting_sheets": 3,
+        "retained_original_cells": 136,
+        "saved_date_matches": 3,
+        "saved_numeric_matches": 73,
+        "saved_text_or_other_matches": 60,
+        "saved_value_matches": 136,
+        "validation_errors": 0
+      },
+      "expected_unavailable": [],
+      "missing_sections": [
+        {
+          "group": "main",
+          "entity": "ROMANIA",
+          "reporting_date": "2026-06-30T00:00:00",
+          "section": "KPI_1.stock_amount",
+          "reason": "section_not_present_in_source"
+        },
+        {
+          "group": "main",
+          "entity": "ROMANIA",
+          "reporting_date": "2026-06-30T00:00:00",
+          "section": "KPI_1.stock_contract_count",
+          "reason": "section_not_present_in_source"
+        },
+        {
+          "group": "main",
+          "entity": "ROMANIA",
+          "reporting_date": "2026-06-30T00:00:00",
+          "section": "KPI_2.efficiency_by_vintage",
+          "reason": "section_not_present_in_source"
+        },
+        {
+          "group": "main",
+          "entity": "ROMANIA",
+          "reporting_date": "2026-06-30T00:00:00",
+          "section": "KPI_2.efficiency_by_month",
+          "reason": "section_not_present_in_source"
+        },
+        {
+          "group": "additional_reports/0",
+          "entity": "ROMANIA",
+          "reporting_date": "2025-12-31T00:00:00",
+          "section": "KPI_1.stock_amount",
+          "reason": "section_not_present_in_source"
+        },
+        {
+          "group": "additional_reports/0",
+          "entity": "ROMANIA",
+          "reporting_date": "2025-12-31T00:00:00",
+          "section": "KPI_1.stock_contract_count",
+          "reason": "section_not_present_in_source"
+        },
+        {
+          "group": "additional_reports/0",
+          "entity": "ROMANIA",
+          "reporting_date": "2025-12-31T00:00:00",
+          "section": "KPI_2.efficiency_by_vintage",
+          "reason": "section_not_present_in_source"
+        },
+        {
+          "group": "additional_reports/0",
+          "entity": "ROMANIA",
+          "reporting_date": "2025-12-31T00:00:00",
+          "section": "KPI_2.efficiency_by_month",
+          "reason": "section_not_present_in_source"
+        }
+      ],
+      "reporting_sheets": [
+        "Project monitoring",
+        "Planning",
+        "Quantitative follow up"
+      ],
+      "source_sha256": "d0ee09023f00179826c954011872b74f9149a2a7ec4f72bdc141742721dbbd66",
+      "reader_warnings": [],
+      "customer_records_read": 0,
+      "directly_reported_sheets": [
+        "Project monitoring",
+        "Planning",
+        "Quantitative follow up"
+      ],
+      "base_calculated_sheets": [],
+      "report_quality_status": "partial"
+    }
+  ],
+  "unprovided_files": [
+    {
+      "relative_input": "base/PORTUGAL.xlsx",
+      "status": "not_provided",
+      "validated": false
+    },
+    {
+      "relative_input": "base/UK.xlsx",
+      "status": "not_provided",
+      "validated": false
+    }
+  ],
+  "differences": [],
+  "differences_omitted": 0
+}

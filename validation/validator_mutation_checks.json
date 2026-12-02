@@ -1,0 +1,90 @@
+{
+  "tests": [
+    {
+      "case": "missing original cell",
+      "expected_difference": "original_cell_missing",
+      "passed": true
+    },
+    {
+      "case": "changed source formula",
+      "expected_difference": "formula_changed",
+      "passed": true
+    },
+    {
+      "case": "changed saved amount",
+      "expected_difference": "value_changed_or_unexpected_null",
+      "passed": true
+    },
+    {
+      "case": "changed number format",
+      "expected_difference": "number_format_changed",
+      "passed": true
+    },
+    {
+      "case": "wrong normalized amount",
+      "expected_difference": "normalized_metric_mismatch",
+      "passed": true
+    },
+    {
+      "case": "invalid normalized address",
+      "expected_difference": "metric_source_sheet_missing",
+      "passed": true
+    },
+    {
+      "case": "wrong actual Norway currency",
+      "expected_difference": "norway_source_currency_relabelled",
+      "passed": true
+    },
+    {
+      "case": "arbitrary null",
+      "expected_difference": "value_changed_or_unexpected_null",
+      "passed": true
+    },
+    {
+      "case": "unproved manual dependency",
+      "expected_difference": "missing_manual_input_not_propagated",
+      "passed": true
+    },
+    {
+      "case": "missing manual not propagated",
+      "expected_difference": "missing_manual_input_not_propagated",
+      "passed": true
+    },
+    {
+      "case": "hybrid manual sheet overwritten",
+      "expected_difference": "value_changed_or_unexpected_null",
+      "passed": true
+    },
+    {
+      "case": "source Excel error changed to zero",
+      "expected_difference": "excel_error_not_preserved",
+      "passed": true
+    },
+    {
+      "case": "missing canonical section",
+      "expected_difference": "canonical_section_missing",
+      "passed": true
+    },
+    {
+      "case": "six independent numeric text examples",
+      "passed": true
+    },
+    {
+      "case": "three hand-expected normalized text/percent/placeholder fixtures",
+      "passed": true
+    },
+    {
+      "case": "all 17 explicit Nordic manual inputs unavailable with source-proven propagation",
+      "passed": true,
+      "affected_cells": 41
+    },
+    {
+      "case": "CLI returns nonzero, caps details without losing counts, optionally records all 4393 source-cell results",
+      "passed": true,
+      "exit_code": 1,
+      "differences": 4,
+      "differences_omitted": 3
+    }
+  ],
+  "passed": 17
+}
